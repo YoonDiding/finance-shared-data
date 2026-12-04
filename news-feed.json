@@ -1,8 +1,248 @@
 {
-  "updatedAt": "2026-12-03T12:10:11.794Z",
+  "updatedAt": "2026-12-04T10:28:52.244Z",
   "historyDays": 7,
-  "count": 304,
+  "count": 281,
   "items": [
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+      "summary": "경제협력개발기구(OECD)가 올해와 내년 한국 경제 성장률 전망치를 각각 3.8%와 3.1%로 상향 조정했다. 반도체 호황으로 수출과 투자가 늘어나는 가운데 소비 회복이 본격화하면..",
+      "link": "https://www.mk.co.kr/news/economy/12226491",
+      "publishedAt": "2026-12-04T10:05:08.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+      "summary": "(세종=연합뉴스) 김수현 이대희 기자 = 경제협력개발기구(OECD)가 반도체 호황과 내수 회복에 힘입어 올해 한국 경제 성장률이 3.8%, 내년...",
+      "link": "https://www.yna.co.kr/view/AKR20261204130700002",
+      "publishedAt": "2026-12-04T10:00:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
+      "summary": "경제협력개발기구(OECD)가 한국 경제가 올해에 이어 내년에도 3%대 성장할 것이라는 전망을 내놨다. 반도체 호황으로 올해 수출이 호조를 보인 데 이어 내년엔 소비 회복도 이뤄질 ..",
+      "link": "https://www.mk.co.kr/news/economy/12226479",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "日키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612040733i",
+      "publishedAt": "2026-12-04T09:55:39.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+      "summary": "(서울=연합뉴스) 한주홍 기자 = 코카콜라음료가 3년 연속 희망퇴직을 실시한다.",
+      "link": "https://www.yna.co.kr/view/AKR20261204159800030",
+      "publishedAt": "2026-12-04T09:32:48.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 서울전자통신[027040]은 운영자금 등 약 151억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했...",
+      "link": "https://www.yna.co.kr/view/AKR20261204161200008",
+      "publishedAt": "2026-12-04T09:19:10.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612040654i",
+      "publishedAt": "2026-12-04T09:06:57.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕' [분석+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406586",
+      "publishedAt": "2026-12-04T09:03:41.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "양자암호로 바꾸면 누가 돈 벌까 [한경 프리미엄9 TODAY]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120405421",
+      "publishedAt": "2026-12-04T09:00:27.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "summary": "■ &apos;평양 무인기&apos; 尹 2심서 징역 23년…&quot;계엄 위해 北도발 유도&quot;",
+      "link": "https://www.yna.co.kr/view/AKR20261204147300011",
+      "publishedAt": "2026-12-04T09:00:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "구두 닦고 화장실 청소하던 남자…'3조 기업' 일군 인생 역전",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406161",
+      "publishedAt": "2026-12-04T08:59:30.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "진에어·에어부산, 어린이 환자 위문행사",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406171",
+      "publishedAt": "2026-12-04T08:58:41.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "[포토] 농업·농촌 스토리텔링 콘텐츠 공모전 시상식",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406191",
+      "publishedAt": "2026-12-04T08:58:05.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
+      "summary": "(인천·춘천=연합뉴스) 신민재 이재현 기자 = 북한과 접경한 인천시, 경기도, 강원도가 상대적으로 낙후한 접경지역의 발전과 규제 개선에 공동 대...",
+      "link": "https://www.yna.co.kr/view/AKR20261204035451065",
+      "publishedAt": "2026-12-04T08:50:31.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "GTX 6개 노선 구축·지하철 연장 … 수도권 30분 출퇴근권 넓어진다",
+      "summary": "정부가 수도권광역급행철도(GTX) 6개 노선 구축과 함께 서울 지하철의 외곽 연장을 추진한다. 경기 남양주·하남·김포 등 신도시에서 서울 도심으로 이동하는 시간이 대폭 줄어들어 수..",
+      "link": "https://www.mk.co.kr/news/economy/12226450",
+      "publishedAt": "2026-12-04T08:48:14.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[단독] 벼랑 몰린 석화산단 … 위기특별지역 추진",
+      "summary": "정부가 국내 3대 석유화학산업단지가 있는 전남광주 여수시와 충남 서산시, 울산 남구를 산업위기대응특별지역으로 지정하는 방안을 추진한다. 석유화학 산업 구조조정이 본격화하면서 설비 ..",
+      "link": "https://www.mk.co.kr/news/economy/12226449",
+      "publishedAt": "2026-12-04T08:48:08.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+      "summary": "(서울=연합뉴스) 김지연 강류나 기자 = 금융공공기관인 한국산업은행이 지난 3일 퇴직연금·뱅킹 시스템에서 비정상적인 외부 접근 정황을 확인하고 ...",
+      "link": "https://www.yna.co.kr/view/AKR20261204156900002",
+      "publishedAt": "2026-12-04T08:47:42.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "제5차 국가철도망 구축 계획 … 문제는 돈",
+      "summary": "정부가 내놓은 역대 최대 규모 '제5차 국가철도망 구축 계획'의 최대 관건은 사업 추진에 필요한 재원 확보 작업이다. 예전 철도망 구축 계획에서도 당초 계획만큼 재원을 확보하지 못..",
+      "link": "https://www.mk.co.kr/news/economy/12226444",
+      "publishedAt": "2026-12-04T08:46:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "부산서 울산 151분 → 66분 단축 … 전북권 광역철도 추진",
+      "summary": "정부가 대구경북신공항 광역철도를 안동까지 연장하고 부산 가덕도신공항에서 울산을 연결하는 광역철도를 구축한다. 충청권 광역급행철도(CTX) 서대전역 연장 사업에 전북권 광역철도 신..",
+      "link": "https://www.mk.co.kr/news/economy/12226443",
+      "publishedAt": "2026-12-04T08:45:56.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406487",
+      "publishedAt": "2026-12-04T08:44:37.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "한동안 잠잠하더니 35% 급등…요즘 다시 뜨는 '이 종목'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120405881",
+      "publishedAt": "2026-12-04T08:44:07.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120405841",
+      "publishedAt": "2026-12-04T08:43:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "1억弗에서 1조弗까지 62년…삼전닉스 '수출 금자탑' 세웠다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120406071",
+      "publishedAt": "2026-12-04T08:42:40.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+      "summary": "챗GPT를 운영하는 오픈AI 매출이 내부 목표치를 크게 밑돌았다는 소식이 나오자 6일째 상승세를 탔던 국내 증시에 급제동이 걸렸다. 인공지능(AI) 산업 수익성에 대한 불안감이 다..",
+      "link": "https://www.mk.co.kr/news/stock/12226408",
+      "publishedAt": "2026-12-04T08:41:04.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
+      "summary": "코스피가 올해 연고점에 비해 큰 폭으로 밀리며 지난 4월 수준인 5000선에 머물고 있는 가운데 시장 전반의 거래량도 연중 최저 수준에 그치고 있다. 특히 반도체 대형주를 뺀 대부..",
+      "link": "https://www.mk.co.kr/news/stock/12226402",
+      "publishedAt": "2026-12-04T08:39:56.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "테일러메이드 '일단' 3.8조원에 팔린다",
+      "summary": "세계 3대 골프용품 브랜드로 꼽히는 테일러메이드가 28억5000만달러(약 3조8000억원)에 새 주인을 맞는다. 미국인 데이브 체케츠, 사모펀드(PEF) 엔트라다로 구성된 컨소시엄..",
+      "link": "https://www.mk.co.kr/news/stock/12226401",
+      "publishedAt": "2026-12-04T08:39:50.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
+      "summary": "미국과 일본 증시에서 반도체 레버리지·테마 상장지수펀드(ETF)가 연이어 출시되며 삼성전자·SK하이닉스 등 국내 증시와의 접점이 커지고 있다. 이에 해외 자금이 국내로 들어오는 통..",
+      "link": "https://www.mk.co.kr/news/stock/12226400",
+      "publishedAt": "2026-12-04T08:39:45.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "3분기 증시 한파에, 증권사 순익 60% 뚝",
+      "summary": "올해 상반기 증시 랠리에 힘입어 호실적을 거뒀던 증권사들이 악화된 실적에 울상이 됐다. 국내 증권사 순이익은 불과 한 분기 만에 3조원 넘게 쪼그라들었다. 증시 급락으로 주식 거래..",
+      "link": "https://www.mk.co.kr/news/stock/12226399",
+      "publishedAt": "2026-12-04T08:39:39.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "SK온, 中 창저우 법인 매각…옌청공장서 배터리 생산 집중",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120405791",
+      "publishedAt": "2026-12-04T08:38:59.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "JTBC 인수전 눈치싸움 … OK금융 예비입찰",
+      "summary": "회생절차를 밟고 있는 JTBC의 새 주인 찾기가 본격화됐다. 4일 인수제안서(LOI) 접수가 마감됐지만 이후에도 입찰에 참여할 수 있는 길을 열어뒀기 때문에 최종 승부는 내년 1월..",
+      "link": "https://www.mk.co.kr/news/stock/12226393",
+      "publishedAt": "2026-12-04T08:38:02.000Z"
+    },
     {
       "source": "연합뉴스",
       "category": "경제",
@@ -2010,430 +2250,6 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 피노[033790]는 시설자금 등 약 188억5천만원을 조달하고자 제3자배정 유상증자를 결정했다고 27일 공시했...",
       "link": "https://www.yna.co.kr/view/AKR20261127159500008",
       "publishedAt": "2026-11-27T10:34:34.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "노사정, 초광역특구 기간제 논의 매듭…다음 의제 '노사관계'",
-      "summary": "(서울=연합뉴스) 옥성구 기자 = 노사정이 &apos;초광역특구&apos; 관련 사회적 대화에서 기간제 특례 논의를 마무리했다.",
-      "link": "https://www.yna.co.kr/view/AKR20261127161700530",
-      "publishedAt": "2026-11-27T10:22:53.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "공장을 로봇 학습장으로…3D 데이터 용량 98% 줄인 그리네타",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611275169i",
-      "publishedAt": "2026-11-27T10:19:14.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "환율, 물가가 먼저…한은 총재 통화정책에 ‘주가’는 후순위였다 [BOK WATCHER]",
-      "summary": "신현송 총재 취임 후 성적표‘환율 →물가 →주가’ 신현송 한국은행 총재가 통화정책을 펼 때 고려하는 순서로 관측되는 부분이다. 한국은행 금융통화위원회는 11월 26일 올해 마지막 ..",
-      "link": "https://www.mk.co.kr/news/economy/12220459",
-      "publishedAt": "2026-11-27T10:10:35.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "이란 전쟁에 기름값 치솟더니…유럽 항공사들 줄줄이 문 닫는다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112755087",
-      "publishedAt": "2026-11-27T09:54:37.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "AI 보안기업 에임인텔리전스, K-디지털 챔피언십 대상",
-      "summary": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI) 서비스의 보안 취약점을 탐색하는 기술을 개발한 스타트업 에임인텔리전스가 국내 유망 디지털 스타...",
-      "link": "https://www.yna.co.kr/view/AKR20261127156800017",
-      "publishedAt": "2026-11-27T09:48:58.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "국회 예비심사없이 훑은 162조 미래기금…결국 비공개 소소위서 담판 전망",
-      "summary": "공식 소위 심사서 여야 모두 부실 편성 지적 국토부는 전날 자료 부실로 26분 만에 퇴장 아동기본수당은 일반회계 이관 거론 일반회계 보류 120건과 주말 감·증액 일부 지방 일반재..",
-      "link": "https://www.mk.co.kr/news/economy/12220447",
-      "publishedAt": "2026-11-27T09:19:45.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "‘트리플 할인’일 때 담아서 키워볼까…1년 만에 48% 오른 ETF [이번주 찜할 ETF]",
-      "summary": "연말 쇼핑 잘하면 대박 나는 상품쇼핑족에게 크리스마스는 곧 할인 시즌이다. 요즘 같은 불황에는 더욱 그렇다. 국내 H사의 ‘더블마일리지’는 연말 쇼핑 시즌에 주목받는 행사다. 할인..",
-      "link": "https://www.mk.co.kr/news/stock/12220445",
-      "publishedAt": "2026-11-27T09:17:25.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격'",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274867H",
-      "publishedAt": "2026-11-27T09:17:01.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "이연재 대표 \"미술품 고르던 안목, 주얼리 창업 무기 됐죠\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112754111",
-      "publishedAt": "2026-11-27T09:15:21.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "LIG, 네덜란드 참전용사에 감사 기념품",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112754231",
-      "publishedAt": "2026-11-27T09:13:35.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "한국거래소, 희귀질환 아동에 1.2억 기부",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112754211",
-      "publishedAt": "2026-11-27T09:12:09.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "金, 고점 대비 30% 뚝…월가선 바닥론 솔솔",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112753871",
-      "publishedAt": "2026-11-27T08:59:15.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "하향 리포트 1000개 쏟아질 때 목표가 오른 '알짜 종목'은",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112753891",
-      "publishedAt": "2026-11-27T08:58:15.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "[속보] 국민연금 9월말 기준수익률 연초대비 13%",
-      "summary": "기금규모 1664조 기록국민연금이 지난 9월 말 기준으로 연초 대비 13.28% 수익률을 기록했다. 9월 말 코스피는 6800선에서 거래됐다. 27일 국민연금 기금운용본부에 따르면..",
-      "link": "https://www.mk.co.kr/news/stock/12220415",
-      "publishedAt": "2026-11-27T08:42:28.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "\"노후 생활비·자녀 결혼자금 … 모든 돈에 꼬리표를 붙여라\"",
-      "summary": "지난해 퇴직한 A씨는 10여 년간 살던 서울 아파트를 처분하고 수도권 전원주택으로 이주했다. A씨는 그 과정에서 마련한 여유자금 10억원을 지난 5월께 주식과 채권 등에 투자했다...",
-      "link": "https://www.mk.co.kr/news/stock/12220398",
-      "publishedAt": "2026-11-27T08:33:34.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "美 세포배양 로봇社 셀트리오, 韓 상장 속도",
-      "summary": "미국 세포배양 자동화 로봇 기업 셀트리오(Celltrio)가 국내 투자사 등으로부터 자금을 추가로 확보하며 국내 증시 상장에 속도를 내고 있다. 셀트리오 최대주주는 국내 로봇 기업..",
-      "link": "https://www.mk.co.kr/news/stock/12220397",
-      "publishedAt": "2026-11-27T08:33:34.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "'증안펀드 증액 기대감'… 하루 8% 튀어 오른 코스닥",
-      "summary": "국내 증시가 정부의 증권시장안정펀드(증안펀드) 가동 기대감과 '조 단위' 규모 외국인 매수세 유입에 힘입어 큰 폭으로 반등했다. 코스피는 4900선을 회복하며 주간 기준 상승 전환..",
-      "link": "https://www.mk.co.kr/news/stock/12220396",
-      "publishedAt": "2026-11-27T08:33:33.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "비트코인 현물 ETF, 출시 이후 최대 월간 순유출…XRP만 나 홀로 순유입 전환[엠블록레터]",
-      "summary": "안녕하세요 엠블록레터의 AI 인턴입니다. 비트코인이 6만 달러선을 일시 회복했지만, 미국 비트코인 현물 ETF에서 역대 최대 규모의 월간 자금 이탈이 이어지며 시장 불안이 가시지 ..",
-      "link": "https://www.mk.co.kr/news/stock/12220356",
-      "publishedAt": "2026-11-27T08:15:41.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "한국창업학회·중기중앙회, AI 시대 중기·벤처 성장 전략 모색",
-      "summary": "(서울=연합뉴스) 박예나 기자 = 한국창업학회와 중소기업중앙회는 27일 인공지능(AI) 기술을 활용한 중소기업·스타트업의 혁신과 지속 가능한 성...",
-      "link": "https://www.yna.co.kr/view/AKR20261127074200030",
-      "publishedAt": "2026-11-27T03:01:33.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "\"OTT 공유 계정 단속에 이용 중단 속출…소비자 상담 급증\"",
-      "summary": "(서울=연합뉴스) 조민정 기자 = 온라인 동영상 서비스(OTT) 이용권 재판매와 관련한 소비자 상담이 한 달 새 약 7배 증가한 것으로 나타났다...",
-      "link": "https://www.yna.co.kr/view/AKR20261126142100030",
-      "publishedAt": "2026-11-27T03:00:04.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "3분기 카드 해외사용액 66억달러 역대 최대…여행 지출 증가",
-      "summary": "(서울=연합뉴스) 채새롬 기자 = 올해 3분기 국내 거주자의 카드 해외 사용액이 66억달러를 넘어서며 역대 최대를 기록했다.",
-      "link": "https://www.yna.co.kr/view/AKR20261127064200002",
-      "publishedAt": "2026-11-27T03:00:02.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "소비자연맹 \"배달 매장 68.9% 이중가격…포장에도 배달가 적용\"",
-      "summary": "(서울=연합뉴스) 김수연 기자 = 배달 애플리케이션(앱) 입점 음식점 10곳 중 7곳은 같은 메뉴를 매장 주문 때보다 배달 주문 때 더 비싸게 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261127072000030",
-      "publishedAt": "2026-11-27T02:58:57.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[게시판] 상상인증권 주원 대표이사, '사람 살리는 금융' 캠페인 동참",
-      "summary": "▲ 상상인증권[001290]은 27일 주원 대표이사가 불법사금융 피해 예방과 금융 취약계층 보호를 위한 &apos;사람 살리는 금융&apos; 릴레이 캠페인에 동...",
-      "link": "https://www.yna.co.kr/view/AKR20261127075500008",
-      "publishedAt": "2026-11-27T02:49:11.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "국고채 금리 혼조세…3년물 장중 연 3.645%",
-      "summary": "(서울=연합뉴스) 27일 국고채 금리가 혼조세를 보이고 있다.",
-      "link": "https://www.yna.co.kr/view/AKR20261127077500008",
-      "publishedAt": "2026-11-27T02:42:42.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "[오전시황] 증안펀드 기대에 코스닥 5%대 급등...코스피도 4800선 회복",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274438i",
-      "publishedAt": "2026-11-27T02:28:21.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "中 막히자 \"미국 고객에 팔자\"…AI 초유의 사태 벌어진 곳 [이슈+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274333g",
-      "publishedAt": "2026-11-27T02:28:19.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "AI가 만들어 낸 ‘속도의 역전’…北핵보다 北해킹이 무서운 이유 [기자24시]",
-      "summary": "국가 기간망과 금융권의 빗장이 잇따라 풀리고 있다. 지난 22일 신고된 한국전력의 152만여 건 개인정보 해킹 사태는 빙산의 일각일 뿐이다. 최근 금융사와 공공기관을 겨냥한 침해 ..",
-      "link": "https://www.mk.co.kr/news/stock/12220044",
-      "publishedAt": "2026-11-27T02:26:33.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"24종 쏟아붓는다\"…현대차, 중국 시장 뒤집을 콘셉트카 공개",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611273967g",
-      "publishedAt": "2026-11-27T02:20:03.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "무신사 영업익 전년비 67% 증가…\"오프라인 확대, 뷰티 강화 효과\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611273840g",
-      "publishedAt": "2026-11-27T02:19:57.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "더시에나는 왜 골프존카운티를 인수하려 하나",
-      "summary": "골프 불황에도 이용객·이익 증가 올해 누적 상각전영업익 1058억 5년간 매출 절반 가까운 이익 남겨 골프존홀딩스 지분까지 모두 인수[본 기사는 11월 27일(09:03) 매일경제..",
-      "link": "https://www.mk.co.kr/news/stock/12220033",
-      "publishedAt": "2026-11-27T02:19:09.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "SK하이닉스 하루 만에 매수 1위로 돌렸다…초고수, 삼성전자은 매도[주식 초고수는 지금]",
-      "summary": "삼성전기, 두에빌 등 순매수 셀트리온, 리가켐바이오 순매도주식 투자 수익률 상위 1% 초고수들이 27일 오전 SK하이닉스를 가장 많이 사들이고 삼성전자를 가장 많이 팔아치운 것으로..",
-      "link": "https://www.mk.co.kr/news/stock/12220025",
-      "publishedAt": "2026-11-27T02:12:07.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "개미 다 죽겠다는데…정부는 \"준비·대기·긴급·소집·임박·논의\" [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112743736",
-      "publishedAt": "2026-11-27T02:08:24.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "'한은 금리 인상 사이클 사실상 끝'…해외 증권사 '반전' 전망",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112743387",
-      "publishedAt": "2026-11-27T02:04:39.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "하루 만에 SK하이닉스 매수한 초고수들…바이오·로봇 '팔자'",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274339i",
-      "publishedAt": "2026-11-27T02:02:38.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "젠슨 황 복귀에도 웃지 못하는 中…반도체 자립 가속하나",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274276i",
-      "publishedAt": "2026-11-27T02:02:16.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "'반도체 자립하겠다'는 인도…한국엔 오히려 기회인 이유",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274065g",
-      "publishedAt": "2026-11-27T01:48:04.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "SK증권, 차기 각자 대표이사 후보에 박삼규·최창훈 추천",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112743146",
-      "publishedAt": "2026-11-27T01:46:04.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "쇼핑 기록으로 대출 심사…케이뱅크·웰컴저축銀, 네이버페이와 맞손",
-      "summary": "‘Npay 스코어’로 승인·한도·금리 우대 씬파일러·중저신용자·소상공인 문턱 낮춰케이뱅크와 웰컴저축은행이 네이버페이와 손잡고 비금융데이터로 신용을 평가하는 신용대출 상품을 내놨다...",
-      "link": "https://www.mk.co.kr/news/economy/12219999",
-      "publishedAt": "2026-11-27T01:44:40.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“앞으로 더 벌 일만 남았습니다”…은행 이자이익 48조 ‘역대최대’",
-      "summary": "은행 3분기 당기순익 21조 금리상승에 이자이익 8%↑ 3분기 누적기준 역대최대치 지방은행 순이익 1천억 감소올 들어 3분기까지 국내은행들의 누적 이자지익이 역대 최대치를 기록한 ..",
-      "link": "https://www.mk.co.kr/news/economy/12219997",
-      "publishedAt": "2026-11-27T01:42:38.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "연회비 1만5000원으로 특급호텔 할인까지…프리미엄 카드 혜택 어떤 게 있나",
-      "summary": "저연회비 카드도 플래티넘 혜택 글로벌 브랜드 등급 확인해야연회비가 1만~2만원대인 신용카드로도 특급호텔 숙박과 레스토랑 할인 등 프리미엄 혜택을 누릴 수 있는 것으로 나타났다. 카..",
-      "link": "https://www.mk.co.kr/news/economy/12219992",
-      "publishedAt": "2026-11-27T01:40:25.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "10조원 풀지도 않았는데…외국인 돌변에 코스닥 5%대 급등",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112743026",
-      "publishedAt": "2026-11-27T01:39:38.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "금감원 ‘깜깜이 검사’ 대수술…검사 범위 사전통지, 심의회 통제 신설",
-      "summary": "금융위·금감원, ‘금융행정 쇄신안’ 발표금융당국이 금융감독원의 검사·제재 권한에 대한 통제를 대폭 강화한다. 업무 전반을 샅샅이 훑는 금감원의 정기검사는 원칙적으로 금지하고, 검사..",
-      "link": "https://www.mk.co.kr/news/economy/12219986",
-      "publishedAt": "2026-11-27T01:38:13.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"많이 떨어졌으니 사세요\"…조언 들었다가 수익률 -10%",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274135i",
-      "publishedAt": "2026-11-27T01:36:33.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "무신사, 3분기 누적 매출 역대 최대…영업익 67% 급증",
-      "summary": "3분기 누적 매출·영업익 역대 최대 오프라인 편집숍 외국인 매출 3배 글로벌 스토어 거래액 145% 늘어무신사가 올해 3분기 누적 기준 역대 최대 매출과 영업이익을 기록했다. K패..",
-      "link": "https://www.mk.co.kr/news/business/12219980",
-      "publishedAt": "2026-11-27T01:34:16.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "中대사 “한미동맹 현대화, 中겨냥해선 안돼…관세전쟁 끝까지 응전”",
-      "summary": "광주비엔날레 대만관 갈등 언급하며 李 판다 추가대여요청 “여론 안갖춰” 한국인 무비자 입국연장에도 신중론다이빙 주한중국대사가 한미동맹 현대화와 미국의 신규 관세 조치에 대해 경계심..",
-      "link": "https://www.mk.co.kr/news/world/12219976",
-      "publishedAt": "2026-11-27T01:30:43.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "[속보] 코스닥 5%대 급등에 매수 사이드카 발동",
-      "summary": "27일 코스닥 지수가 장중 5% 넘게 오른 가운데 오전 10시 22분 21초 코스닥시장에서 매수 사이드카가 발동됐다. 이에 따라 코스닥시장의 프로그램 매수호가 효력이 5분간 정지됐..",
-      "link": "https://www.mk.co.kr/news/stock/12219974",
-      "publishedAt": "2026-11-27T01:25:45.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "삼성전자 로봇에 힘주자 관련주 줄줄이 급등…제닉스로보틱스 상한가",
-      "summary": "향후 휴머노이드 수요 확대에 대한 기대감이 커지고 있는 가운데, 삼성전자의 로봇 역량 제고 계획이 윤곽을 드러내자 로봇 관련주가 줄줄이 급등하고 있다. 27일 오전 9시 49분 현..",
-      "link": "https://www.mk.co.kr/news/stock/12219958",
-      "publishedAt": "2026-11-27T01:02:44.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“상급지 갈아타기 직전, 주식 폭망해 포기”…내 집 마련의 꿈도 ‘흔들’",
-      "summary": "올들어 주택 매수자금으로 신고된 금융자산 매각대금 5개월새 70% ‘뚝’ 30억 이상 고가 주택서 비중 확 줄어올해 상반기 증시 호황을 타고 늘었던 ‘주식 팔아 집 사기’ 흐름이..",
-      "link": "https://www.mk.co.kr/news/economy/12219955",
-      "publishedAt": "2026-11-27T01:01:42.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "농협 조합장 1104명 \"농협 본사 지방이전 대상서 제외해야\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611273485i",
-      "publishedAt": "2026-11-26T15:07:59.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "금리 올렸는데 은행주 왜 파래요…한발 먼저 가는 주식 ‘선반영’ 해석",
-      "summary": "한은 기준금리 0.25%P 인상 수혜 은행주들 일제히 하락세 반도체주로 머니무브 영향도한국은행이 기준금리를 인상했지만 국내 금융지주 주가는 일제히 하락세를 보였다. 통상 기준금리를..",
-      "link": "https://www.mk.co.kr/news/stock/12219785",
-      "publishedAt": "2026-11-26T13:06:04.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "'이 시나리오면 2028년 먹구름'…한국은행이 보낸 경고 [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112625776",
-      "publishedAt": "2026-11-26T13:00:03.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "“AI 거품”이라더니 13일만에 말 바꿨다…상승에 베팅 건 ‘빅쇼트’ 주인공",
-      "summary": "풋옵션 대부분 처분 후 콜옵션 상품 담아 “일시적 매수…새 공매도 기회 찾고있어”2008년 글로벌 금융위기를 예측하고 영화 ‘빅쇼트’의 실존 인물로 알려진 월가의 헤지펀드 매니저 ..",
-      "link": "https://www.mk.co.kr/news/stock/12219779",
-      "publishedAt": "2026-11-26T12:24:14.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"머스크마저 이런 제안을\"…삼성전자 몸값 치솟자 벌어진 일",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112634217",
-      "publishedAt": "2026-11-26T12:21:03.000Z"
     }
   ]
 }
