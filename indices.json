@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:28:52.678Z",
+  "updatedAt": "2026-12-05T02:43:35.976Z",
   "indices": [
     {
       "symbol": "^KS11",
@@ -11,7 +11,7 @@
       "dayChange": -276.72,
       "dayChangePct": -5.01,
       "monthChangePct": -7.78,
-      "lastUpdated": "2026-12-04T06:32:50.000Z",
+      "lastUpdated": "2026-12-04T11:05:40.000Z",
       "candles": [
         {
           "date": "2026-11-04",
@@ -112,17 +112,13 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 24773.02,
-      "previous": 24689.01,
-      "dayChange": 84.01,
-      "dayChangePct": 0.34,
-      "monthChangePct": -3.74,
-      "lastUpdated": "2026-12-03T22:15:59.000Z",
+      "current": 24186.78,
+      "previous": 24773.02,
+      "dayChange": -586.24,
+      "dayChangePct": -2.37,
+      "monthChangePct": -0.53,
+      "lastUpdated": "2026-12-04T22:15:59.000Z",
       "candles": [
-        {
-          "date": "2026-11-04",
-          "close": 25736.51
-        },
         {
           "date": "2026-11-05",
           "close": 24315
@@ -202,6 +198,10 @@
         {
           "date": "2026-12-03",
           "close": 24773.02
+        },
+        {
+          "date": "2026-12-04",
+          "close": 24186.78
         }
       ]
     },
@@ -210,17 +210,13 @@
       "name": "S&P 500",
       "short": "S&P500",
       "currency": "USD",
-      "current": 7405.98,
-      "previous": 7401.26,
-      "dayChange": 4.72,
-      "dayChangePct": 0.06,
-      "monthChangePct": -3.68,
-      "lastUpdated": "2026-12-03T21:39:21.000Z",
+      "current": 7297.07,
+      "previous": 7405.98,
+      "dayChange": -108.91,
+      "dayChangePct": -1.47,
+      "monthChangePct": -0.77,
+      "lastUpdated": "2026-12-04T21:45:25.000Z",
       "candles": [
-        {
-          "date": "2026-11-04",
-          "close": 7688.62
-        },
         {
           "date": "2026-11-05",
           "close": 7353.73
@@ -300,6 +296,10 @@
         {
           "date": "2026-12-03",
           "close": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "close": 7297.07
         }
       ]
     }
