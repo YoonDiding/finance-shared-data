@@ -1,8 +1,216 @@
 {
-  "updatedAt": "2026-12-05T11:21:51.308Z",
+  "updatedAt": "2026-12-06T01:58:51.846Z",
   "historyDays": 7,
-  "count": 240,
+  "count": 246,
   "items": [
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "스페이스X는 왜 지수 편입 날 빠졌나ㅣ월가는 이렇게 읽는다(5화) [매플 인뎁스]",
+      "summary": "‘월가는 이렇게 읽는다’ 5화지난 7월, 지수펀드가 43억 달러어치를 의무적으로 사들인 날 스페이스X 주가는 오히려 6.8% 빠졌습니다. 이달 같은 장면이 세 배 큰 규모로 돌아옵..",
+      "link": "https://www.mk.co.kr/news/stock/12227026",
+      "publishedAt": "2026-12-06T01:53:57.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612061869i",
+      "publishedAt": "2026-12-06T01:48:21.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“주식으로 돈 좀 벌었어요”…금융자산 10억 넘는 부자, 작년 7만명 늘어",
+      "summary": "지난해 증시 상승에 힘입어 국내에서 금융자산을 10억원 이상 보유한 부자가 1년 새 약 7만명 늘어 처음으로 50만명을 넘어선 것으로 추정됐다. 이들이 보유한 금융자산은 전체 가계..",
+      "link": "https://www.mk.co.kr/news/stock/12227014",
+      "publishedAt": "2026-12-06T01:33:41.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612061794i",
+      "publishedAt": "2026-12-06T01:32:12.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리티톡]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612040359g",
+      "publishedAt": "2026-12-06T01:30:01.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "summary": "■ 전국 덮친 주말 폭우·강풍에 피해 속출…최대 103.5㎜ 퍼부어",
+      "link": "https://www.yna.co.kr/view/AKR20261206016700011",
+      "publishedAt": "2026-12-06T01:30:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "고점 대비 68% 급락한 비트코인…“바닥이냐 아니냐”",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612061796i",
+      "publishedAt": "2026-12-06T01:18:55.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612061819g",
+      "publishedAt": "2026-12-06T01:18:46.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "LGU+, 야구 방송 중계에 5G 네트워크 슬라이싱 실증",
+      "summary": "(서울=연합뉴스) 신선미 기자 = LG유플러스[032640]는 5일 고척스카이돔에서 열린 &apos;한일 드림 플레이어즈 게임 2026&apos; 방송 중계에 5...",
+      "link": "https://www.yna.co.kr/view/AKR20261206015700017",
+      "publishedAt": "2026-12-06T01:04:15.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "“대출부터 갚지 마세요”…월세 300만원 받는 부부의 재테크",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612049579i",
+      "publishedAt": "2026-12-06T01:00:05.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+      "summary": "(서울=연합뉴스) 채새롬 기자 = 한국은행의 기준금리 인상과 시장금리 상승 영향으로 은행들이 잇따라 정기예금 금리를 높이고 있다.",
+      "link": "https://www.yna.co.kr/view/AKR20261205042600002",
+      "publishedAt": "2026-12-06T01:00:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "中 전기차의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612038409i",
+      "publishedAt": "2026-12-06T00:54:02.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "전남광주 개발이익 시민환원 제도화…지역 재투자 유도",
+      "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시가 각종 개발사업과 해상풍력 발전사업에서 발생하는 이익을 시민과 어업인에게 돌려주기 위한 ...",
+      "link": "https://www.yna.co.kr/view/AKR20261204137900054",
+      "publishedAt": "2026-12-06T00:40:00.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "NH농협금융, 소상공인에 2조3천725억원 보증부 대출 공급",
+      "summary": "(서울=연합뉴스) 채새롬 기자 = NH농협금융은 NH농협은행이 올해 2월 전국 지역신용보증재단과 특별출연 협약을 맺고 11월 말까지 2조3천72...",
+      "link": "https://www.yna.co.kr/view/AKR20261206014700002",
+      "publishedAt": "2026-12-06T00:28:42.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "G마켓 \"중소 판매자 지원 온라인박람회 거래액 1조3천억원 돌파\"",
+      "summary": "(서울=연합뉴스) 홍국기 기자 = G마켓(지마켓)은 중소 셀러(판매자) 성장 지원 프로그램인 &apos;상생 페스티벌&apos;의 18년간 누적 거래액이 1조3천...",
+      "link": "https://www.yna.co.kr/view/AKR20261206013900030",
+      "publishedAt": "2026-12-06T00:04:56.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "부실채권 팔수록 손해…4대 은행 매각 순손실 1년새 두 배로",
+      "summary": "연체율 관리 위해 정리 나섰지만 경기악화에 매각 손실 부담 커져국내 4대 시중은행이 올해 대출채권(부실채권)을 팔면서 입은 순손실이 1년 새 두 배 넘게 불어난 것으로 나타났다. ..",
+      "link": "https://www.mk.co.kr/news/economy/12227001",
+      "publishedAt": "2026-12-06T00:02:32.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "대기업·금융기관 뭉칫돈 유입…5대 은행 정기예금 7조원 늘어",
+      "summary": "개인보다 기업·금융기관 자금 유입 주도 반도체 대기업 예치 효과는 은행별로 엇갈려 연말 만기 집중에 은행권 유동성 관리도 영향지난달 5대 은행의 정기예금이 한 달 새 7조원 넘게 ..",
+      "link": "https://www.mk.co.kr/news/economy/12227000",
+      "publishedAt": "2026-12-06T00:01:46.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“돈 다 줬는데 돌려주질 않는다뇨”…‘손해 막심’ 계약보험, 행사 취소전용 있었다",
+      "summary": "관객 안전사고 대비 배상책임보험 출연진·스태프 부상 대비 상해보험 대관 조건으로 보험 가입 요구하기도본격적인 연말 공연 시즌을 맞아 콘서트 등 각종 공연이 잇따라 열리고 있다. 수..",
+      "link": "https://www.mk.co.kr/news/economy/12226998",
+      "publishedAt": "2026-12-06T00:00:45.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"내 퇴직연금 어쩌나\"…파랗게 물든 계좌에 꼭 해야 할 3가지",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612037175i",
+      "publishedAt": "2026-12-06T00:00:02.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
+      "summary": "은행·증권주 배당기준일 보니 금융사 7곳 중 6곳 이듬해로 삼성증권 올 정기주총 이후로 매수 마감일, 종목마다 제각각“찬바람 불면 배당주.” 이 증시 격언은 상장사들이 통상 12월..",
+      "link": "https://www.mk.co.kr/news/stock/12226993",
+      "publishedAt": "2026-12-05T23:53:12.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“월 130만원 번다더니, 순자산은 1억5천만원?”…‘모은 돈’ 따라 달라졌다",
+      "summary": "고소득·소득순위 상관관계 달라 소득 하위 20% 가구 10곳중 1곳 빚 제외해도 전체가구 상위 40% 은퇴 전 경제활동 자산 축적때문지난해 소득이 하위 20%에 속한 가구 10곳 ..",
+      "link": "https://www.mk.co.kr/news/economy/12226989",
+      "publishedAt": "2026-12-05T23:51:07.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120512526",
+      "publishedAt": "2026-12-05T23:00:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“월 1000만원 벌어도 저축은 0원”…맞벌이 부부 퇴직 앞두고 어쩌나 [퇴직금 들고 나왔습니다]",
+      "summary": "“부부가 함께 퇴직할 날이 얼마 남지 않았는데 모아놓은 돈이 너무 적습니다. 맞벌이로 매달 천만원 이상 벌고 있는데도 통장에 남는 돈이 거의 없습니다.” 은퇴를 앞둔 5060세대 ..",
+      "link": "https://www.mk.co.kr/news/economy/12226963",
+      "publishedAt": "2026-12-05T21:21:03.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
+      "summary": "美·日 증시에 잇따라 상장 원주 담는 해외 ETF도 증가 레버리지 변동성은 우려미국과 일본 증시에서 반도체 레버리지·테마 상장지수펀드(ETF)가 연이어 출시되며 삼성전자·SK하이닉..",
+      "link": "https://www.mk.co.kr/news/stock/12226958",
+      "publishedAt": "2026-12-05T20:55:51.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
+      "summary": "올해 인수·합병(M&A) 시장을 달군 대형 딜 일부가 해를 넘겨야 마무리될 전망이다. 맘스터치와 BKR(버거킹), 노랑통닭 등 식음료(F&B) 딜이 대표적이다. 맘스터치는 본입찰이..",
+      "link": "https://www.mk.co.kr/news/stock/12226943",
+      "publishedAt": "2026-12-05T12:28:57.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "바이낸스, 양자컴 보안 연구에 131억 지원…비트코인 12% 하락",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120514307",
+      "publishedAt": "2026-12-05T10:59:26.000Z"
+    },
     {
       "source": "매일경제",
       "category": "경제",
@@ -28,6 +236,14 @@
       "publishedAt": "2026-12-05T10:27:34.000Z"
     },
     {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"날개 달린 주식은 사지 마라\"…여러 번 물린 버핏이 세운 철칙",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120514157",
+      "publishedAt": "2026-12-05T10:21:02.000Z"
+    },
+    {
       "source": "매일경제",
       "category": "경제",
       "title": "원유 도입 시점에 갈린 정유사 손실보전액…결국 ‘조삼모사’ 되나?",
@@ -50,6 +266,14 @@
       "summary": "美정부 차세대 암호체계 전환 권고 보안株 동반 급등, 실적은 아직 적자인공지능(AI) 해킹 피해가 잇따르자 이를 막아줄 네트워크 보안업체들의 주가가 치솟고 있다. AI 기술이 기존..",
       "link": "https://www.mk.co.kr/news/stock/12226879",
       "publishedAt": "2026-12-05T06:56:12.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "'삼전닉스만 보고 있었는데'…전문가가 찍은 다음 승부처 [이수의 ETF줌인]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026120401056",
+      "publishedAt": "2026-12-05T06:00:06.000Z"
     },
     {
       "source": "연합뉴스",
@@ -1746,182 +1970,6 @@
       "summary": "(서울=연합뉴스) 오예진 기자 = 지난해 종합건설업체의 건설 매출이 감소하고 자금 회수 기간이 더 길어지는 등 경영 지표가 전반적으로 악화한 것...",
       "link": "https://www.yna.co.kr/view/AKR20261129033500003",
       "publishedAt": "2026-11-29T05:27:24.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "summary": "■ [르포] 토익 부정행위 오해받을까 긴장한 응시생들…&quot;안경도 투명테로&quot;",
-      "link": "https://www.yna.co.kr/view/AKR20261129021000011",
-      "publishedAt": "2026-11-29T01:30:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-      "summary": "(시드니=연합뉴스) 조다운 기자 = 조정식 국회의장이 5박 7일간의 일본·호주 순방 일정을 마무리하고 29일(이하 현지시간) 호주 시드니에서 귀...",
-      "link": "https://www.yna.co.kr/view/AKR20261129003900001",
-      "publishedAt": "2026-11-29T01:30:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
-      "summary": "(서울=연합뉴스) 박초롱 기자 = LG전자가 미래 세대와의 접점을 넓히기 위해 국내 대학에서 운영해 온 브랜드 체험공간 &apos;어나더 캠퍼스(Anot...",
-      "link": "https://www.yna.co.kr/view/AKR20261129021800003",
-      "publishedAt": "2026-11-29T01:21:51.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다",
-      "summary": "(서울=연합뉴스) 박초롱 기자 = SK가 국내외 인공지능(AI) 기업 연합체인 &apos;K-AI 얼라이언스&apos;를 회원사 100개, 기업가치 100조원 규...",
-      "link": "https://www.yna.co.kr/view/AKR20261129020300003",
-      "publishedAt": "2026-11-29T01:06:58.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "\"통관까지 3분\"…CJ대한통운, 인천항에 해상특송센터 본격 가동",
-      "summary": "(서울=연합뉴스) 정수연 기자 = 지난 25일 찾은 인천 중구 항동 인천항 아암물류2단지.",
-      "link": "https://www.yna.co.kr/view/AKR20261128040100030",
-      "publishedAt": "2026-11-29T01:00:00.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "'스시자로' 사러 일본 간다더니…첫 국산 비만약 초도물량 완판",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112965677",
-      "publishedAt": "2026-11-29T00:36:47.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "이랜드월드, 하도급대금 연동 우수기업 선정…공정위원장 표창",
-      "summary": "(서울=연합뉴스) 조민정 기자 = 이랜드월드는 하도급대금 연동제 정착과 협력사 상생협력 성과를 인정받아 공정거래위원장 표창을 받았다.",
-      "link": "https://www.yna.co.kr/view/AKR20261129017200030",
-      "publishedAt": "2026-11-29T00:28:01.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
-      "summary": "택시 기본요금 최대 700원 인상 상하수도·도시가스·주차요금도 ‘들썩’ 누적 적자에 요금 현실화 불가피중동 전쟁으로 인한 물가 불안과 경기 침체 등으로 한동안 인상을 미뤄왔던 지방..",
-      "link": "https://www.mk.co.kr/news/economy/12220831",
-      "publishedAt": "2026-11-29T00:26:53.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611296530i",
-      "publishedAt": "2026-11-29T00:10:59.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112965247",
-      "publishedAt": "2026-11-29T00:06:59.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"고작 월 20만원인데\"…노후 준비 포기하면 안 되는 이유",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611262891i",
-      "publishedAt": "2026-11-29T00:00:19.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "비트코인, 6만달러 회복했지만…\"추가 하락 가능성\" 경고",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274488i",
-      "publishedAt": "2026-11-29T00:00:17.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"30만원씩 따박따박 넣었는데\"…연말정산 세금 더 줄이는 법 [김연지의 연금빌드업]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112748776",
-      "publishedAt": "2026-11-29T00:00:12.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "'월가의 암살자' 파미 콰디르, 그가 찍은 한국 중소형주는 '이것'",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611296316i",
-      "publishedAt": "2026-11-29T00:00:10.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "기다리는 동안에도 열 수 있는 '코인의 문' [김민승의 ₿피셜]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274115i",
-      "publishedAt": "2026-11-29T00:00:07.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611274833i",
-      "publishedAt": "2026-11-29T00:00:04.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "정부가 먼저 '매도 폭탄'…뒤통수 맞은 개미들 등 돌렸다 [차이나 워치]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611263474i",
-      "publishedAt": "2026-11-28T23:54:02.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
-      "summary": "여당, 대부업법 개정안 논의 검사 범위·인력 확충은 과제지방자치단체 등록 대부업체의 일탈 사례가 계속 나오면서, 금융당국의 감독권 안에 두도록 하는 법 개정이 추진되고 있다. 금융..",
-      "link": "https://www.mk.co.kr/news/economy/12220817",
-      "publishedAt": "2026-11-28T23:52:24.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026112964527",
-      "publishedAt": "2026-11-28T23:23:40.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "美 데이터센터는 전선을 왜 韓보다 더 많이 쓸까…'캠퍼스형'의 비밀",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202611286279i",
-      "publishedAt": "2026-11-28T23:00:12.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
-      "summary": "황현천 카카오뱅크 AI서비스개발팀장 AX공로로 ‘금융의 날’ 표창 카카오뱅크 AI모임통장 비서 대화 맥락 사람처럼 파악하게 행원 가르치듯 일일이 교육“고객 접점에 있는 행원을 키..",
-      "link": "https://www.mk.co.kr/news/society/12220805",
-      "publishedAt": "2026-11-28T21:05:47.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
-      "summary": "주가연계신탁 시장 주도권 넘어가 은행 수탁액 급감…증권사는 증가 시장 위축 속 업권별 흐름 엇갈려 은행은 주식형 신탁서 입지 확대홍콩 H지수 주가연계증권(ELS) 대규모 손실 사태..",
-      "link": "https://www.mk.co.kr/news/economy/12220801",
-      "publishedAt": "2026-11-28T21:04:24.000Z"
     }
   ]
 }
