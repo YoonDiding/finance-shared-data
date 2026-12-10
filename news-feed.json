@@ -1,8 +1,248 @@
 {
-  "updatedAt": "2026-12-09T15:46:19.163Z",
+  "updatedAt": "2026-12-10T09:08:02.183Z",
   "historyDays": 7,
-  "count": 289,
+  "count": 310,
   "items": [
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’",
+      "summary": "코스피 1.71% 올라 5350선 주요지수 정기변경 변수 넘겨 IT섹터 편출 삼성SDI·LG전자 동시호가서 직전가 대비 반등선물·옵션 동시 만기일에다 주요 지수의 정기 변경에 따라..",
+      "link": "https://www.mk.co.kr/news/stock/12231320",
+      "publishedAt": "2026-12-10T09:03:37.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+      "summary": "(서울=연합뉴스) 홍지인 기자 = 인사혁신처는 2026년도 국가공무원 7급 공개경쟁 채용시험에 695명이 최종 합격했다고 10일 밝혔다.",
+      "link": "https://www.yna.co.kr/view/AKR20261210111800001",
+      "publishedAt": "2026-12-10T09:00:04.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "summary": "■ 한준호 &quot;장관 지명 관련 여러차례 뜻 전달…대통령 의중 있었을 것&quot;",
+      "link": "https://www.yna.co.kr/view/AKR20261210180200011",
+      "publishedAt": "2026-12-10T09:00:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "KB증권, 10년만에 단독대표 체제로…IB·WM 시너지 강화",
+      "summary": "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속..",
+      "link": "https://www.mk.co.kr/news/stock/12231316",
+      "publishedAt": "2026-12-10T08:47:49.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
+      "summary": "유진-다올證 M&A와는 별개 2024년엔 우리금융과 협상[본 기사는 12월 10일(17:46) 매일경제 자본시장 전문 유료매체인 ‘레이더M’에 보도 된 기사입니다] 다올투자증권이 ..",
+      "link": "https://www.mk.co.kr/news/stock/12231315",
+      "publishedAt": "2026-12-10T08:47:18.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121027301",
+      "publishedAt": "2026-12-10T08:43:15.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121027131",
+      "publishedAt": "2026-12-10T08:41:51.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "AMRO, 내년 한국 성장률 두달만에 2.7%→4% 상향",
+      "summary": "아세안+3 거시경제조사기구(AMRO)가 내년 한국 경제성장률을 4%로 상향 조정했다. 주요 국제기구 가운데 내년 한국 성장률을 4%대로 제시한 곳은 AMRO가 처음이다. 다만 반도..",
+      "link": "https://www.mk.co.kr/news/economy/12231288",
+      "publishedAt": "2026-12-10T08:38:42.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "LNG값 뛰자 … 수은, 가스公에 2조 금융지원",
+      "summary": "한국수출입은행이 액화천연가스(LNG)의 원활한 확보를 위해 한국가스공사에 15억달러(약 2조원)를 금융 지원한다. 10일 산업계에 따르면 수출입은행과 가스공사는 오는 23일 이 같..",
+      "link": "https://www.mk.co.kr/news/economy/12231286",
+      "publishedAt": "2026-12-10T08:38:41.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "K원전 수주 쏟아지는데 … 건설인력 태부족",
+      "summary": "한국이 국내외 원전 시장 진출에 속도를 내고 있지만 정작 원전 건설을 총괄할 전문인력은 턱없이 부족한 것으로 나타났다. 설계 인력뿐만 아니라 건설사업을 관리할 중급 관리자 확보에도..",
+      "link": "https://www.mk.co.kr/news/economy/12231287",
+      "publishedAt": "2026-12-10T08:38:41.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "\"삼전닉스 여윳돈 363조… 배당 늘릴 유인책 필요\"",
+      "summary": "한국은행이 삼성전자와 SK하이닉스가 올해 벌어들인 순이익 가운데 배당·투자 등에 쓰고 남은 돈이 363조원에 달할 것으로 분석했다. 반도체 호황에 따라 기업 이익은 급증했지만 투자..",
+      "link": "https://www.mk.co.kr/news/economy/12231284",
+      "publishedAt": "2026-12-10T08:38:40.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "국세청 '홈택스' AI 장착 \"세금신고 방법 물어봐요\"",
+      "summary": "납세자가 일상적인 말로 질문해도 인공지능(AI)이 알아서 세무정보와 서비스를 제공하는 AI 검색이 '홈택스 앱'에 도입됐다. 국세청은 10일 기존 '손택스'를 전면 개편한 홈택스 ..",
+      "link": "https://www.mk.co.kr/news/economy/12231285",
+      "publishedAt": "2026-12-10T08:38:40.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[포토] 신한카드, 전통시장 소비 촉진 캠페인",
+      "summary": "",
+      "link": "https://www.mk.co.kr/news/economy/12231282",
+      "publishedAt": "2026-12-10T08:38:39.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "美 23시간·日 5시간 30분 … 도쿄거래소도 연장 검토",
+      "summary": "미국 주식시장이 지난 6일 '23시간 거래 시대'를 연 것에 대응해 일본 도쿄증권거래소가 시간외거래 신설을 중심으로 거래시간 연장을 논의한다고 10일 니혼게이자이신문(닛케이)이 보..",
+      "link": "https://www.mk.co.kr/news/stock/12231275",
+      "publishedAt": "2026-12-10T08:37:51.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "美서도 올해 최악 신상은 '단일종목·레버리지 ETF'",
+      "summary": "미국 상장지수펀드(ETF) 시장에서도 단일종목·레버리지 ETF가 '최악의 신상품'으로 꼽혔다. 9일(현지시간) 세계적인 금융 리서치 기업 모닝스타는 올해 미국 ETF 시장에 신규 ..",
+      "link": "https://www.mk.co.kr/news/stock/12231277",
+      "publishedAt": "2026-12-10T08:37:51.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "IMM, 코오롱인더 반도체 소재 사업 품었다",
+      "summary": "코오롱인더스트리가 디스플레이·인쇄회로기판(PCB) 소재 사업을 IMM프라이빗에쿼티(IMM PE)에 약 2500억원에 넘긴다. IMM PE는 올해 이화다이아몬드공업에 이어 반도체 ..",
+      "link": "https://www.mk.co.kr/news/stock/12231274",
+      "publishedAt": "2026-12-10T08:37:50.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121026911",
+      "publishedAt": "2026-12-10T08:34:40.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+      "summary": "(서울=연합뉴스) 김지연 기자 = 자본시장 대전환위원회는 10일 더불어민주당 K-자본시장 특별위원회와 만나 자본시장 개혁을 위한 입법 지원 방안...",
+      "link": "https://www.yna.co.kr/view/AKR20261210175800002",
+      "publishedAt": "2026-12-10T08:34:36.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+      "summary": "(서울=연합뉴스) 이상서 기자 = 중소벤처기업부와 한국중소벤처기업유통원은 10일 충남 천안에서 소상공인 디지털 전환 지원 공간인 &apos;소담스퀘어 충...",
+      "link": "https://www.yna.co.kr/view/AKR20261210175100030",
+      "publishedAt": "2026-12-10T08:30:11.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "[P전송금지]대주주보다 소액주주에 더 주는 차등배당 기업 늘었다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121026431",
+      "publishedAt": "2026-12-10T08:27:10.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121026461",
+      "publishedAt": "2026-12-10T08:24:54.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"삼전닉스 순익 증가세…2028년 급속 둔화\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121026481",
+      "publishedAt": "2026-12-10T08:24:08.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+      "summary": "(서울=연합뉴스) 강수련 김지연 기자 = 지난 9월 말 이후 석 달도 안 돼 전자금융업체와 온라인투자연계금융업체에서 47건의 침해사고가 발생하고...",
+      "link": "https://www.yna.co.kr/view/AKR20261210120051002",
+      "publishedAt": "2026-12-10T08:20:49.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "[포토] 패션과 AI의 만남…젠틀몬스터 '인텔리전트 아이웨어' 출시",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102581i",
+      "publishedAt": "2026-12-10T08:19:58.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 10일 국고채 금리 대체로 상승했다.",
+      "link": "https://www.yna.co.kr/view/AKR20261210165651008",
+      "publishedAt": "2026-12-10T08:18:53.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102586i",
+      "publishedAt": "2026-12-10T08:16:23.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "배터리協 \"비위행위 직원 20여명 적발…조직 쇄신할 것\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102574i",
+      "publishedAt": "2026-12-10T08:16:14.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "반도체가 채운 곳간…나라살림 45조 '역대급 흑자'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102517i",
+      "publishedAt": "2026-12-10T08:09:48.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"새로운 '홈택스 앱'으로 편리하게 세금 신고\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102502i",
+      "publishedAt": "2026-12-10T07:48:07.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "홀몸노인 고독사 찾아낸 '이 사람'…정부도 박수 쳤다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612102320g",
+      "publishedAt": "2026-12-10T07:07:31.000Z"
+    },
     {
       "source": "한국경제",
       "category": "경제",
@@ -2242,78 +2482,6 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/2026120382591",
       "publishedAt": "2026-12-03T09:17:40.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026120383011",
-      "publishedAt": "2026-12-03T09:08:02.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "18억 5561만원 vs 3871만원… 상하위 20% 자산격차 '최대'",
-      "summary": "우리나라 가구 평균 자산이 6억원에 육박했다. 집값과 주가 상승 등에 힘입어 가구 평균 자산은 1년 새 4.9% 늘어났지만, 순자산 상위 10% 가구가 전체 순자산의 47%를 보유..",
-      "link": "https://www.mk.co.kr/news/economy/12225493",
-      "publishedAt": "2026-12-03T08:46:02.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "실손보험 가입자 4%가 비급여 보험금 절반 받아",
-      "summary": "실손의료보험에서 500만원을 초과하는 고액 보험금을 받은 가입자는 전체의 1~4%에 불과하지만 이들이 받은 보험금은 비급여 보험금의 최대 49%를 차지하는 것으로 나타났다. 일부 ..",
-      "link": "https://www.mk.co.kr/news/economy/12225489",
-      "publishedAt": "2026-12-03T08:44:26.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "[표] 외국환율고시표",
-      "summary": "",
-      "link": "https://www.mk.co.kr/news/economy/12225487",
-      "publishedAt": "2026-12-03T08:44:25.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "\"기업의 성공 왜 국가가 몰수하나\" … 여야, 한목소리로 과잉규제 지적",
-      "summary": "3일 국회에서 열린 디지털자산기본법(디지털자산업의 혁신과 이용자 보호에 관한 법률) 공청회에서는 여야 국회의원들이 거래소 대주주 지분 제한을 놓고 한목소리로 우려를 나타내는 이례적..",
-      "link": "https://www.mk.co.kr/news/stock/12225443",
-      "publishedAt": "2026-12-03T08:39:12.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "[단독] 신한證, 美 AI 기업 ‘람다’ 투자 잭팟…1년 만에 2배 회수",
-      "summary": "GPU 빌려주는 클라우드社 시리즈D 단계서 136억 투자 AI 보안 앨리스에도 100억 베팅[본 기사는 12월 03일(17:12) 매일경제 자본시장 전문 유료매체인 ‘레이더M’에 ..",
-      "link": "https://www.mk.co.kr/news/stock/12225425",
-      "publishedAt": "2026-12-03T08:36:39.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "하나증권 각자대표 체제로 … 관리 정영균·WM 박재현",
-      "summary": "하나금융그룹은 하나증권을 사업부문별 각자대표이사 체제로 전환한다고 전했다. 관리대표이사 후보에는 정영균 하나증권 부사장을, WM대표이사 후보에는 박재현 전 한국투자증권 전무를 각각..",
-      "link": "https://www.mk.co.kr/news/stock/12225420",
-      "publishedAt": "2026-12-03T08:34:04.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "ETF는 거래 줄었는데, 인버스 ETN은 확 늘었다",
-      "summary": "국내 증시가 조정기를 맞았던 지난 11월 주식과 상장지수펀드(ETF)는 위축됐으나 상장지수증권(ETN) 시장은 오히려 거래가 활발해진 것으로 집계됐다. 하락장에서 수익을 추구하는 ..",
-      "link": "https://www.mk.co.kr/news/stock/12225417",
-      "publishedAt": "2026-12-03T08:34:03.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "반등장에도 팔아치운 개미, 반도체 대거 사들인 외국인",
-      "summary": "코스피가 연일 반등세를 이어가며 장중 5500선을 회복했지만 긴 급락장에 지친 개인투자자들이 시장을 떠나고 있다. 개인투자자들은 주가가 오를 때마다 보유 주식을 팔아 '탈출'에 나..",
-      "link": "https://www.mk.co.kr/news/stock/12225416",
-      "publishedAt": "2026-12-03T08:34:02.000Z"
     }
   ]
 }
