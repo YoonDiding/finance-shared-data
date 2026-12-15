@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T18:14:36.272Z",
+  "updatedAt": "2026-12-15T15:10:17.369Z",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "short": "KOSPI",
       "currency": "KRW",
-      "current": 5064.32,
-      "previous": 5351.09,
-      "dayChange": -286.77,
-      "dayChangePct": -5.36,
-      "monthChangePct": -0.71,
-      "lastUpdated": "2026-12-14T11:05:40.000Z",
+      "current": 5131.24,
+      "previous": 5064.32,
+      "dayChange": 66.92,
+      "dayChangePct": 1.32,
+      "monthChangePct": 0.6,
+      "lastUpdated": "2026-12-15T11:05:40.000Z",
       "candles": [
         {
           "date": "2026-11-16",
@@ -92,6 +92,10 @@
         {
           "date": "2026-12-11",
           "close": 5064.32
+        },
+        {
+          "date": "2026-12-14",
+          "close": 5131.24
         }
       ]
     },
@@ -100,12 +104,12 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 23483.38,
-      "previous": 23587.96,
-      "dayChange": -104.58,
-      "dayChangePct": -0.44,
-      "monthChangePct": -4.19,
-      "lastUpdated": "2026-12-14T18:14:32.000Z",
+      "current": 23394.49,
+      "previous": 23308.75,
+      "dayChange": 85.74,
+      "dayChangePct": 0.37,
+      "monthChangePct": -4.55,
+      "lastUpdated": "2026-12-15T15:10:16.000Z",
       "candles": [
         {
           "date": "2026-11-16",
@@ -185,7 +189,11 @@
         },
         {
           "date": "2026-12-14",
-          "close": 23483.38
+          "close": 23308.75
+        },
+        {
+          "date": "2026-12-15",
+          "close": 23394.49
         }
       ]
     },
@@ -194,12 +202,12 @@
       "name": "S&P 500",
       "short": "S&P500",
       "currency": "USD",
-      "current": 7027.03,
-      "previous": 7066.17,
-      "dayChange": -39.14,
-      "dayChangePct": -0.55,
-      "monthChangePct": -5.25,
-      "lastUpdated": "2026-12-14T18:14:35.000Z",
+      "current": 6974.96,
+      "previous": 6984.58,
+      "dayChange": -9.62,
+      "dayChangePct": -0.14,
+      "monthChangePct": -5.95,
+      "lastUpdated": "2026-12-15T15:10:12.000Z",
       "candles": [
         {
           "date": "2026-11-16",
@@ -279,7 +287,11 @@
         },
         {
           "date": "2026-12-14",
-          "close": 7027.03
+          "close": 6984.58
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6974.96
         }
       ]
     }
