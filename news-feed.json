@@ -1,8 +1,160 @@
 {
-  "updatedAt": "2026-12-16T09:23:08.458Z",
+  "updatedAt": "2026-12-16T19:43:57.080Z",
   "historyDays": 7,
-  "count": 283,
+  "count": 281,
   "items": [
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“LA보다 억만장자가 많은 회사” … 역대 최대 IPO가 만든 앤트로픽 ‘개미’들 [앤트로픽 100]",
+      "summary": "앤트로픽에 대한 100가지 사실 (51~100)2020년 12월. 오픈AI에서 GPT-2·GPT-3 개발을 이끌던 물리학자 다리오 아모데이는 여동생 다니엘라와 동료들을 데리고 회사..",
+      "link": "https://www.mk.co.kr/news/it/12235652",
+      "publishedAt": "2026-12-16T19:40:00.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174964i",
+      "publishedAt": "2026-12-16T17:07:46.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174959i",
+      "publishedAt": "2026-12-16T16:21:04.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장전 요것만]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174948i",
+      "publishedAt": "2026-12-16T15:45:47.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "AI거품붕괴보다 더 무섭다…월가를 덮친 새로운 공포",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174946i",
+      "publishedAt": "2026-12-16T15:36:05.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174945i",
+      "publishedAt": "2026-12-16T15:26:41.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174937i",
+      "publishedAt": "2026-12-16T15:10:59.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612164569i",
+      "publishedAt": "2026-12-16T14:45:35.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "애플,마이크론과 11.5조원 규모 특수메모리 공급계약 체결",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612164924i",
+      "publishedAt": "2026-12-16T14:38:58.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 16만주를 108억원에 취득한다고...",
+      "link": "https://www.yna.co.kr/view/AKR20261216170500008",
+      "publishedAt": "2026-12-16T12:00:28.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+      "summary": "(서울=연합뉴스) 코스피 상장사 HD현대마린솔루션[443060]은 싱가포르의 투자 및 지주회사 관련 사업 자회사(HD Hyundai Marine...",
+      "link": "https://www.yna.co.kr/view/AKR20261216169100008",
+      "publishedAt": "2026-12-16T12:00:02.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "박홍근 \"당 분열 매우 우려…국민 삶 개선 관점서 평가 받아야\"",
+      "summary": "(세종=연합뉴스) 안채원 기자 = 박홍근 기획예산처 장관은 16일 최근 더불어민주당 내부 갈등 상황과 관련해 &quot;문재인 대통령도 노무현 대통령도,...",
+      "link": "https://www.yna.co.kr/view/AKR20261216183900002",
+      "publishedAt": "2026-12-16T11:51:16.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "부실징후기업 1년 새 40% 급증…금융위기후 17년만 최다(종합)",
+      "summary": "(서울=연합뉴스) 김지연 기자 = 올해 부실징후기업이 308곳으로 1년 새 40% 가까이 급증한 것으로 나타났다.",
+      "link": "https://www.yna.co.kr/view/AKR20261216070651002",
+      "publishedAt": "2026-12-16T11:03:49.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121643106",
+      "publishedAt": "2026-12-16T11:00:04.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“북한도 아닌데, 고향 못갑니다”…시군구 56% 인구소멸위험",
+      "summary": "산업연, K-지방소멸지수 발표 15년간 소멸위험 탈출 2곳뿐전국 시군구 절반 이상이 지방소멸 위험에 처한 것으로 나타났다. 15년 전 소멸위험 지역으로 분류됐던 75곳 가운데 위기..",
+      "link": "https://www.mk.co.kr/news/economy/12235993",
+      "publishedAt": "2026-12-16T10:46:16.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[부고] 김창규(우리벤처파트너스 대표이사)씨 모친상",
+      "summary": "▲ 조재희 씨 별세, 김성규(전 성균관대 교수), 재규(중앙대 의대 교수), 창규(우리벤처파트너스 대표이사), 순복 모친상, 한기선(전 한강유역...",
+      "link": "https://www.yna.co.kr/view/AKR20261216180800002",
+      "publishedAt": "2026-12-16T10:30:25.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "한은, 지방 이전 움직임에 술렁…총력 저지 태세",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = 한국은행 본점의 지방 이전이 유력 검토되고 있다는 소식에 한은 집행간부부터 말단 조사역까지 &apos;초(超)비상 모드...",
+      "link": "https://www.yna.co.kr/view/AKR20261216178200002",
+      "publishedAt": "2026-12-16T10:22:25.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“원금손실? 내 일은 아니겠지”…경고에도 100조 넘은 파생결합상품",
+      "summary": "3분기 ELS 발행 33% 늘고 ELB 등 파생결합사채 12%↑국내 파생결합증권·사채 잔액이 지난 3분기 3년9개월 만에 100조원 수준을 회복했다. 특히 파생결합사채(ELB·DL..",
+      "link": "https://www.mk.co.kr/news/stock/12235989",
+      "publishedAt": "2026-12-16T10:18:30.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646371",
+      "publishedAt": "2026-12-16T09:18:40.000Z"
+    },
     {
       "source": "연합뉴스",
       "category": "경제",
@@ -10,6 +162,14 @@
       "summary": "(서울=연합뉴스) 강류나 기자 = 금융위원회는 16일 횡령 사실을 재무제표에 반영하지 않아 회계처리 기준을 위반한 대우산업개발 전 회장 등 3명...",
       "link": "https://www.yna.co.kr/view/AKR20261216170400002",
       "publishedAt": "2026-12-16T09:09:29.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646541",
+      "publishedAt": "2026-12-16T09:01:20.000Z"
     },
     {
       "source": "매일경제",
@@ -2090,182 +2250,6 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/202612102320g",
       "publishedAt": "2026-12-10T07:07:31.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090399i",
-      "publishedAt": "2026-12-09T15:05:20.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "美 금리 인상 앞두고 뉴욕증시 기술주 약세 출발…AI 투자 위축 우려 [월가 업&다운]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090398i",
-      "publishedAt": "2026-12-09T14:42:51.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090394i",
-      "publishedAt": "2026-12-09T14:31:29.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090391i",
-      "publishedAt": "2026-12-09T14:19:22.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "증시 운명 가를 12월 FOMC",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090383i",
-      "publishedAt": "2026-12-09T14:10:10.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090364i",
-      "publishedAt": "2026-12-09T13:19:22.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026120903727",
-      "publishedAt": "2026-12-09T13:18:45.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-      "summary": "(서울=연합뉴스) 박초롱 기자 = 사이버 공격에 대응해 전 세계 생산시설의 가동을 일제히 중단했던 LG에너지솔루션이 모든 공장의 생산을 재개했다...",
-      "link": "https://www.yna.co.kr/view/AKR20261209061551003",
-      "publishedAt": "2026-12-09T13:17:20.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-      "summary": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 9일 &quot;재건축이나 재개발이 특정 시기에 몰릴 경우 전월세 문제나 주택 가격 문제가 발생할 수 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261209180151001",
-      "publishedAt": "2026-12-09T13:10:58.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "'그 남자의 입만 본다'…코스피 폭락에 울던 개미들 '초긴장' [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026120992936",
-      "publishedAt": "2026-12-09T13:00:02.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "美, 반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090319i",
-      "publishedAt": "2026-12-09T12:23:06.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-      "summary": "(워싱턴·서울=연합뉴스) 이유미 특파원 고현실 기자 = 도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 기준금리 결정을 앞두고 연준 이...",
-      "link": "https://www.yna.co.kr/view/AKR20261209053551071",
-      "publishedAt": "2026-12-09T12:16:20.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
-      "summary": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 9일 &quot;재건축이나 재개발이 특정 시기에 몰릴 경우 전월세 문제나 주택 가격 문제가 발생할 수 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261209180100001",
-      "publishedAt": "2026-12-09T12:06:53.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"커피 한 잔에 명품 에코백\"…비 오는 새벽에도 '오픈런' [박수림의 요즘 여기]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612099172g",
-      "publishedAt": "2026-12-09T12:00:04.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "“모비스 70층입니다, 간만에 웃네요”…CES 앞두고 9.1% 급등",
-      "summary": "내달 CES서 로봇 핵심부품 공개 피지컬AI 오토에버·글로비스도↑ 車부품 넘어 성장 재평가 기대현대차그룹이 진행하는 로봇·자율주행 등 피지컬 인공지능(AI) 사업에 대한 기대감이 ..",
-      "link": "https://www.mk.co.kr/news/stock/12230296",
-      "publishedAt": "2026-12-09T11:03:14.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026120993076",
-      "publishedAt": "2026-12-09T11:00:02.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
-      "summary": "(서울=연합뉴스) 강류나 기자 = 금융당국이 9일 휴민로보틱스, 세인홈시스, 아진산업[013310], 시스네오텍, 포스크리에이티브파티 등 5개사...",
-      "link": "https://www.yna.co.kr/view/AKR20261209177000002",
-      "publishedAt": "2026-12-09T10:55:07.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 한국산업은행이 그간 번번이 매각이 무산됐던 KDB생명을 IBK연금보험과 합병하는 방식을 검토하는 것으로 9일 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261209177700002",
-      "publishedAt": "2026-12-09T10:53:16.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612090255i",
-      "publishedAt": "2026-12-09T10:28:25.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
-      "summary": "미래에셋, 글로벌메모리TOP10 한국판 라운드힐 DRAM ETF 中 최대 D램 기업 창신메모리 한미일 대표株들과 함께 투자 대만 난야테크놀로지도 포함국내 삼성전자와 SK하이닉스, ..",
-      "link": "https://www.mk.co.kr/news/stock/12230281",
-      "publishedAt": "2026-12-09T10:22:39.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
-      "summary": "반차·유연근로시간제에도 적용 김영훈 “현장 불편 해소될 것”내일부터 하루 4시간만 근무하는 노동자는 30분의 휴게시간을 갖지 않고 곧바로 퇴근할 수 있게 된다. 9일 고용노동부는 ..",
-      "link": "https://www.mk.co.kr/news/economy/12230273",
-      "publishedAt": "2026-12-09T09:43:52.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“하도 찍자고 해서”…이런 사진 더 자주 나와야 국민이 편하다 [논설실 Pick]",
-      "summary": "터치, 말·감정 넘어서는 정치 거목의 자질 ‘주먹 인사’로 매력 키운 버락 오바마처럼 ‘손 온도’ 높여 국민에게 희망 주는 정치를백 마디 말보다 가만히 만나는 손이 애틋할 때가 있..",
-      "link": "https://www.mk.co.kr/news/economy/12229954",
-      "publishedAt": "2026-12-09T09:30:00.000Z"
     }
   ]
 }
