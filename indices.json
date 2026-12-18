@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:10:29.768Z",
+  "updatedAt": "2026-12-18T00:03:49.582Z",
   "indices": [
     {
       "symbol": "^KS11",
@@ -10,13 +10,9 @@
       "previous": 5010.04,
       "dayChange": 29.65,
       "dayChangePct": 0.59,
-      "monthChangePct": 1.43,
+      "monthChangePct": -0.55,
       "lastUpdated": "2026-12-17T11:05:40.000Z",
       "candles": [
-        {
-          "date": "2026-11-17",
-          "close": 4968.48
-        },
         {
           "date": "2026-11-18",
           "close": 5067.44
@@ -108,17 +104,13 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 24182.3,
+      "current": 24420.18,
       "previous": 23448.5,
-      "dayChange": 733.8,
-      "dayChangePct": 3.13,
-      "monthChangePct": -0.6,
-      "lastUpdated": "2026-12-17T16:10:23.000Z",
+      "dayChange": 971.68,
+      "dayChangePct": 4.14,
+      "monthChangePct": -0.04,
+      "lastUpdated": "2026-12-17T22:15:59.000Z",
       "candles": [
-        {
-          "date": "2026-11-17",
-          "close": 24328.38
-        },
         {
           "date": "2026-11-18",
           "close": 24429.88
@@ -201,7 +193,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 24182.3
+          "close": 24420.18
         }
       ]
     },
@@ -210,17 +202,13 @@
       "name": "S&P 500",
       "short": "S&P500",
       "currency": "USD",
-      "current": 7138.73,
+      "current": 7196.6,
       "previous": 6974.08,
-      "dayChange": 164.65,
-      "dayChangePct": 2.36,
-      "monthChangePct": -2.75,
-      "lastUpdated": "2026-12-17T16:10:28.000Z",
+      "dayChange": 222.52,
+      "dayChangePct": 3.19,
+      "monthChangePct": -1.73,
+      "lastUpdated": "2026-12-17T22:04:54.000Z",
       "candles": [
-        {
-          "date": "2026-11-17",
-          "close": 7340.53
-        },
         {
           "date": "2026-11-18",
           "close": 7323.63
@@ -303,7 +291,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 7138.73
+          "close": 7196.6
         }
       ]
     }
