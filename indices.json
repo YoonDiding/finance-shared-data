@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T00:00:18.875Z",
+  "updatedAt": "2026-12-19T08:48:20.905Z",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "short": "KOSPI",
       "currency": "KRW",
-      "current": 5153.66,
-      "previous": 5039.69,
-      "dayChange": 113.97,
-      "dayChangePct": 2.26,
-      "monthChangePct": 1.7,
+      "current": 5150.48,
+      "previous": 5153.66,
+      "dayChange": -3.18,
+      "dayChangePct": -0.06,
+      "monthChangePct": 1.64,
       "lastUpdated": "2026-12-18T11:05:40.000Z",
       "candles": [
         {
@@ -100,6 +100,10 @@
         {
           "date": "2026-12-17",
           "close": 5153.66
+        },
+        {
+          "date": "2026-12-18",
+          "close": 5150.48
         }
       ]
     },
@@ -211,7 +215,7 @@
       "dayChange": 104.73,
       "dayChangePct": 1.46,
       "monthChangePct": 1.75,
-      "lastUpdated": "2026-12-18T21:40:32.000Z",
+      "lastUpdated": "2026-12-18T21:00:00.000Z",
       "candles": [
         {
           "date": "2026-11-19",
