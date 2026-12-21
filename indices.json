@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:29:26.912Z",
+  "updatedAt": "2026-12-21T00:02:41.198Z",
   "indices": [
     {
       "symbol": "^KS11",
@@ -10,21 +10,9 @@
       "previous": 5153.66,
       "dayChange": -3.18,
       "dayChangePct": -0.06,
-      "monthChangePct": 1.64,
+      "monthChangePct": 9.39,
       "lastUpdated": "2026-12-18T11:05:40.000Z",
       "candles": [
-        {
-          "date": "2026-11-18",
-          "close": 5067.44
-        },
-        {
-          "date": "2026-11-19",
-          "close": 5137.89
-        },
-        {
-          "date": "2026-11-20",
-          "close": 4869.96
-        },
         {
           "date": "2026-11-23",
           "close": 4708.54
