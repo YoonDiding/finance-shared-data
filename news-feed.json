@@ -1,8 +1,112 @@
 {
-  "updatedAt": "2026-12-21T09:55:46.397Z",
+  "updatedAt": "2026-12-21T19:38:02.080Z",
   "historyDays": 7,
-  "count": 384,
+  "count": 386,
   "items": [
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612224026i",
+      "publishedAt": "2026-12-21T16:11:44.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612214003i",
+      "publishedAt": "2026-12-21T15:07:31.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612213983i",
+      "publishedAt": "2026-12-21T14:21:56.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122133256",
+      "publishedAt": "2026-12-21T13:00:02.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
+      "summary": "“거래급감에 상장유지 의미없어져” 내년 1월 금융지주 승계절차 검증금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다. 지난..",
+      "link": "https://www.mk.co.kr/news/stock/12239753",
+      "publishedAt": "2026-12-21T12:57:54.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612213929i",
+      "publishedAt": "2026-12-21T12:25:06.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612212738g",
+      "publishedAt": "2026-12-21T12:00:02.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“하루에 순이익 548억씩 냈습니다”…4대금융 20조 벌어들인 돈줄 어디",
+      "summary": "지난해 18조원서 12% 늘어 주택담보 등 가계대출 막히자 기업비중 늘려 이자이익 방어 점포·인력 줄여 비용도 효율화 내년 순익 증가율 둔화 전망올해 4대 금융지주(KB·신한·하나..",
+      "link": "https://www.mk.co.kr/news/economy/12239714",
+      "publishedAt": "2026-12-21T11:57:11.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
+      "link": "https://www.yna.co.kr/view/AKR20261221161300008",
+      "publishedAt": "2026-12-21T11:31:41.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "비트맥스, 460억원 제3자배정 유상증자",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
+      "link": "https://www.yna.co.kr/view/AKR20261221160700008",
+      "publishedAt": "2026-12-21T11:31:27.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+      "summary": "(서울=연합뉴스) 코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
+      "link": "https://www.yna.co.kr/view/AKR20261221160000008",
+      "publishedAt": "2026-12-21T11:30:49.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’",
+      "summary": "英 이코노미스트지 선정 韓, AI인프라 투자 붐 특수한국이 영국 시사주간지 이코노미스트가 선정한 올해 가장 뛰어난 경제 성과를 거둔 국가 2위에 올랐다. 인공지능(AI) 인프라스트..",
+      "link": "https://www.mk.co.kr/news/world/12239667",
+      "publishedAt": "2026-12-21T11:01:44.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612213624i",
+      "publishedAt": "2026-12-21T11:00:03.000Z"
+    },
     {
       "source": "매일경제",
       "category": "경제",
@@ -2986,94 +3090,6 @@
       "summary": "외국인 투자자가 지난 10월 이후 두 달 반 만에 8거래일 연속 순매도세를 이어갔다. 이달 들어 누적 순매도 규모만 8조원에 육박하고 있다. 매물 압박으로 코스피는 장중 한때 50..",
       "link": "https://www.mk.co.kr/news/stock/12234917",
       "publishedAt": "2026-12-15T08:42:52.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "저축은행 4.3%·지방은행 4.2%…다시 늘어난 연 4%대 예금",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612149614i",
-      "publishedAt": "2026-12-14T16:36:08.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "트럼프에 줄섰던 美CEO들…변신하거나 변호사 찾거나",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612159633i",
-      "publishedAt": "2026-12-14T16:30:43.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "美 경제 떠받친 AI 인프라 투자…JP모건 \"내년 정점 가능성\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612159620i",
-      "publishedAt": "2026-12-14T15:21:23.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"진정한 반등 위해 더 큰 투매 필요\"…15일 앤트로픽 보호예수 해제 [박신영의 개장전 요것만]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612159621i",
-      "publishedAt": "2026-12-14T15:17:25.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "스마트폰 불황에도 \"아이폰은 달라\"…씨티 애플 목표가 상향",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612149605i",
-      "publishedAt": "2026-12-14T14:44:20.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "AI 무장한 해커 2명에 美 정부기관 80곳 뚫렸다…NASA·핵연구시설까지",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612149599i",
-      "publishedAt": "2026-12-14T14:16:19.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "나스닥, 지난주 급락 딛고 1% 가까이 상승…앤트로픽이 주도 [월가 업&다운]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612149591i",
-      "publishedAt": "2026-12-14T13:38:44.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "월가 IB 8곳, 앤트로픽에 매수·비중확대…씨티 \"185달러 간다\" [월가 업&다운]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612149586i",
-      "publishedAt": "2026-12-14T13:26:57.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "코스피 폭락 버텼는데…'단 하루 남았다' 개미들 긴장한 까닭 [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121490836",
-      "publishedAt": "2026-12-14T13:00:02.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121495037",
-      "publishedAt": "2026-12-14T10:44:55.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "한은, 13년만에 金 사들였다",
-      "summary": "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다. 한은이 실물 금을 사들인 것은 2013년 이후 13년 만이다. 이번 매입으로 한은의 금 보유량은 104.7..",
-      "link": "https://www.mk.co.kr/news/economy/12233977",
-      "publishedAt": "2026-12-14T10:43:40.000Z"
     }
   ]
 }
