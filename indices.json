@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T17:19:46.685Z",
+  "updatedAt": "2026-12-23T00:54:04.415Z",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "short": "KOSPI",
       "currency": "KRW",
-      "current": 5290.34,
-      "previous": 5150.48,
-      "dayChange": 139.86,
-      "dayChangePct": 2.72,
-      "monthChangePct": 12.36,
-      "lastUpdated": "2026-12-22T11:05:40.000Z",
+      "current": 5298.67,
+      "previous": 5290.34,
+      "dayChange": 8.33,
+      "dayChangePct": 0.16,
+      "monthChangePct": 12.53,
+      "lastUpdated": "2026-12-23T00:33:50.000Z",
       "candles": [
         {
           "date": "2026-11-23",
@@ -96,6 +96,10 @@
         {
           "date": "2026-12-21",
           "close": 5290.34
+        },
+        {
+          "date": "2026-12-23",
+          "close": 5298.67
         }
       ]
     },
@@ -104,12 +108,12 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 24587.28,
+      "current": 24745.98,
       "previous": 25017.28,
-      "dayChange": -430,
-      "dayChangePct": -1.72,
-      "monthChangePct": 2.07,
-      "lastUpdated": "2026-12-22T17:19:45.000Z",
+      "dayChange": -271.3,
+      "dayChangePct": -1.08,
+      "monthChangePct": 2.72,
+      "lastUpdated": "2026-12-22T22:15:59.000Z",
       "candles": [
         {
           "date": "2026-11-23",
@@ -193,7 +197,7 @@
         },
         {
           "date": "2026-12-22",
-          "close": 24587.28
+          "close": 24745.98
         }
       ]
     },
@@ -202,12 +206,12 @@
       "name": "S&P 500",
       "short": "S&P500",
       "currency": "USD",
-      "current": 7282.78,
-      "previous": 7349.16,
-      "dayChange": -66.38,
-      "dayChangePct": -0.9,
-      "monthChangePct": 0.63,
-      "lastUpdated": "2026-12-22T17:19:45.000Z",
+      "current": 7349.16,
+      "previous": 7301.33,
+      "dayChange": 47.83,
+      "dayChangePct": 0.66,
+      "monthChangePct": 1.55,
+      "lastUpdated": "2026-12-21T21:00:00.000Z",
       "candles": [
         {
           "date": "2026-11-23",
@@ -288,10 +292,6 @@
         {
           "date": "2026-12-21",
           "close": 7349.16
-        },
-        {
-          "date": "2026-12-22",
-          "close": 7282.78
         }
       ]
     }
