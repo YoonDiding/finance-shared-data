@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T00:54:04.415Z",
+  "updatedAt": "2026-12-23T09:24:14.377Z",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "short": "KOSPI",
       "currency": "KRW",
-      "current": 5298.67,
+      "current": 5223.44,
       "previous": 5290.34,
-      "dayChange": 8.33,
-      "dayChangePct": 0.16,
-      "monthChangePct": 12.53,
-      "lastUpdated": "2026-12-23T00:33:50.000Z",
+      "dayChange": -66.9,
+      "dayChangePct": -1.26,
+      "monthChangePct": 10.94,
+      "lastUpdated": "2026-12-23T06:32:20.000Z",
       "candles": [
         {
           "date": "2026-11-23",
@@ -99,7 +99,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 5298.67
+          "close": 5223.44
         }
       ]
     },
@@ -108,11 +108,11 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 24745.98,
-      "previous": 25017.28,
-      "dayChange": -271.3,
-      "dayChangePct": -1.08,
-      "monthChangePct": 2.72,
+      "current": 25017.28,
+      "previous": 24888.18,
+      "dayChange": 129.1,
+      "dayChangePct": 0.52,
+      "monthChangePct": 3.85,
       "lastUpdated": "2026-12-22T22:15:59.000Z",
       "candles": [
         {
@@ -194,10 +194,6 @@
         {
           "date": "2026-12-21",
           "close": 25017.28
-        },
-        {
-          "date": "2026-12-22",
-          "close": 24745.98
         }
       ]
     },
@@ -211,7 +207,7 @@
       "dayChange": 47.83,
       "dayChangePct": 0.66,
       "monthChangePct": 1.55,
-      "lastUpdated": "2026-12-21T21:00:00.000Z",
+      "lastUpdated": "2026-12-22T21:36:55.000Z",
       "candles": [
         {
           "date": "2026-11-23",
