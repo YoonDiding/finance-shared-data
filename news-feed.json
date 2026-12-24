@@ -1,8 +1,248 @@
 {
-  "updatedAt": "2026-12-24T01:01:17.639Z",
+  "updatedAt": "2026-12-24T09:40:44.781Z",
   "historyDays": 7,
-  "count": 461,
+  "count": 446,
   "items": [
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[인사] KB국민카드·KB신용정보",
+      "summary": "&amp;lt;KB국민카드&amp;gt;",
+      "link": "https://www.yna.co.kr/view/AKR20261224162100002",
+      "publishedAt": "2026-12-24T09:25:54.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"별일 없지?\" 대신 기프티콘…\"고생했다\" 아낌없이 셀프 선물",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122413321",
+      "publishedAt": "2026-12-24T09:23:05.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "20대 \"다음폰은 갤럭시\"…선호도서 아이폰 추월",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122414281",
+      "publishedAt": "2026-12-24T09:13:58.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "SK하이닉스, 강남 호텔 부지 샀다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122414291",
+      "publishedAt": "2026-12-24T09:13:23.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "사조, '참치캔 맞수' 동원에 M&A 성적 참패",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122414261",
+      "publishedAt": "2026-12-24T09:13:03.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122414241",
+      "publishedAt": "2026-12-24T09:12:26.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122414231",
+      "publishedAt": "2026-12-24T09:12:08.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "'석유 최고가격제' 정유사에 1조 손실보상",
+      "summary": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 큰 폭..",
+      "link": "https://www.mk.co.kr/news/economy/12242576",
+      "publishedAt": "2026-12-24T09:01:00.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+      "summary": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
+      "link": "https://www.mk.co.kr/news/economy/12242472",
+      "publishedAt": "2026-12-24T09:01:00.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "summary": "■ 故조석래 효성 명예회장 살해 의혹…서울대병원 의료진 수사",
+      "link": "https://www.yna.co.kr/view/AKR20261224150600011",
+      "publishedAt": "2026-12-24T09:00:01.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
+      "summary": "◇ M급 승진",
+      "link": "https://www.yna.co.kr/view/AKR20261224158600064",
+      "publishedAt": "2026-12-24T08:54:02.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
+      "summary": "",
+      "link": "https://www.mk.co.kr/news/economy/12242573",
+      "publishedAt": "2026-12-24T08:49:13.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "NH 보험계열사 차기대표 … 생보 백남성·손보 김철회",
+      "summary": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다. 24일 금융권에 따르면 농협금융지주 임원후보추천위원회는 전날 NH농협생명 차기 대표이사로 백남성 농협중..",
+      "link": "https://www.mk.co.kr/news/economy/12242572",
+      "publishedAt": "2026-12-24T08:49:12.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "몸집 키우는 기획처 … 미래기금 전담조직 만든다",
+      "summary": "다음달 2일 출범 1주년을 맞는 기획예산처가 미래대응기금 사업비 집행을 총괄할 국장급 조직 신설을 추진한다. 나랏돈을 제대로 썼는지 따져 이듬해 예산에 반영하기 위해 실장급 재정 ..",
+      "link": "https://www.mk.co.kr/news/economy/12242569",
+      "publishedAt": "2026-12-24T08:49:11.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저",
+      "summary": "반도체 호황에 한국이 올해 1인당 국민소득 4만달러를 넘어설 것으로 예상되지만 체감 경기는 좀처럼 나아지지 않고 있다. 거시경제의 가파른 성장세와 달리 고용과 소득, 소비심리 등 ..",
+      "link": "https://www.mk.co.kr/news/economy/12242570",
+      "publishedAt": "2026-12-24T08:49:11.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "코스피, 외국인 수급 동조화 '역대 최고'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122413121",
+      "publishedAt": "2026-12-24T08:37:50.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "미래대응기금 증시 유입 효과?…기관, 삼전닉스 1.5조 쓸어담아",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122413131",
+      "publishedAt": "2026-12-24T08:36:49.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
+      "summary": "내년 2월 토큰증권 제도 시행을 앞두고 국내 증권사 4곳이 블록체인 인프라스트럭처를 공유하고 투자상품 교차 판매를 추진한다. KB증권은 지난 23일 서울 여의도 본사에서 삼성증권,..",
+      "link": "https://www.mk.co.kr/news/stock/12242491",
+      "publishedAt": "2026-12-24T08:35:12.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
+      "summary": "미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과 판매 규제를 완화하는 법안을 통과시키면서 삼성에피스홀딩스 주가가 지난 일주일 새 16% 올랐다. 덕분에 삼성에피스홀딩스는 시..",
+      "link": "https://www.mk.co.kr/news/stock/12242488",
+      "publishedAt": "2026-12-24T08:35:11.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122412981",
+      "publishedAt": "2026-12-24T08:30:00.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "[인사] KB금융지주·KB국민은행",
+      "summary": "&amp;lt;KB금융지주&amp;gt;",
+      "link": "https://www.yna.co.kr/view/AKR20261224152100002",
+      "publishedAt": "2026-12-24T08:29:39.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
+      "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
+      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
+      "publishedAt": "2026-12-24T08:29:28.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
+      "summary": "(서울=연합뉴스) 임기창 기자 = 현대건설이 분양가상한제 적용 최고 분양가로 관심을 끈 서울 서초구 &apos;디에이치 반포124&apos;(반포주공1단지 1·2...",
+      "link": "https://www.yna.co.kr/view/AKR20261224150300003",
+      "publishedAt": "2026-12-24T08:17:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241062i",
+      "publishedAt": "2026-12-24T08:00:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "이부진 94억·곽동신 69억 손실…자사주 투자, 회장님도 물렸다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241125i",
+      "publishedAt": "2026-12-24T07:41:34.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612240605i",
+      "publishedAt": "2026-12-24T07:33:35.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
+      "summary": "코스피가 24일 전 거래일보다 0.44% 상승하며 이틀 연속 오름세를 이어갔다. 장 초반 5300선에 근접했으나 상승폭을 줄여 5240대에서 마감했다. 기관은 유가증권시장에서 1조..",
+      "link": "https://www.mk.co.kr/news/stock/12242371",
+      "publishedAt": "2026-12-24T07:09:08.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
+      "summary": "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다. 해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..",
+      "link": "https://www.mk.co.kr/news/stock/12242258",
+      "publishedAt": "2026-12-24T05:51:42.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "에브리봇, 2027년 경영 화두 ‘AI IN MOTION’ 선포…피지컬 AI 사업화 가속",
+      "summary": "피지컬 AI 로봇 전문기업 에브리봇이 2027년 경영 화두로 ‘AI IN MOTION’을 내걸고 AI 기술을 실제 제품·서비스로 구현하는 데 역량을 쏟는다. 에브리봇은 24일 ‘A..",
+      "link": "https://www.mk.co.kr/news/stock/12242257",
+      "publishedAt": "2026-12-24T05:51:22.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
+      "summary": "KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다. 블록체인 기반 거래 인프라를 공동으로 활용하는 것은 물론 투자상..",
+      "link": "https://www.mk.co.kr/news/stock/12242241",
+      "publishedAt": "2026-12-24T05:45:12.000Z"
+    },
     {
       "source": "한국경제",
       "category": "경제",
@@ -3330,366 +3570,6 @@
       "summary": "KB국민·신한·하나은행에 이어 우리은행까지 국내 4대 시중은행이 모두 해킹 피해를 보면서 금융위원회가 은행권 보안 대책 점검에 나선다. 17일 금융당국과 금융권에 따르면 금융위는 ..",
       "link": "https://www.mk.co.kr/news/economy/12237057",
       "publishedAt": "2026-12-17T10:00:58.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
-      "summary": "(서울=연합뉴스) 김지연 한지훈 강류나 기자 = 금융위원회가 최근 잇달아 해킹 피해가 발생한 5대 지주와 은행을 다음 주 소집할 것으로 17일 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261217176100002",
-      "publishedAt": "2026-12-17T09:31:58.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "국민연금 돈 20년 굴린 최광욱…“자사주 소각·배당 확대로 1만피 가능” [한국의 위대한 투자자]",
-      "summary": "⑩ 최광욱 더제이자산운용 대표 1편국내 주식운용업계에서 큰손 기관 자금을 맡아 굴리기란 쉽지 않은 일이다. 자금 성격은 장기 투자이지만 위탁 운용사에 대한 평가에선 단기 성과도 ..",
-      "link": "https://www.mk.co.kr/news/stock/12237043",
-      "publishedAt": "2026-12-17T09:11:17.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
-      "summary": "▲ 우리금융미래재단은 전국 보호아동 6천500명에게 총 8억원 규모의 크리스마스 선물 &apos;우리는 해&apos; 꿈 응원상자를 전달했다고 17일 밝혔다. 임...",
-      "link": "https://www.yna.co.kr/view/AKR20261217175400002",
-      "publishedAt": "2026-12-17T09:07:20.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "한화에어로, 공정거래 자율준수 우수 등급 연속 획득",
-      "summary": "(서울=연합뉴스) 임성호 기자 = 한화에어로스페이스는 17일 공정거래위원회의 &apos;2026 공정거래 자율준수 프로그램 (CP)&apos; 평가에서 2024년...",
-      "link": "https://www.yna.co.kr/view/AKR20261217173400003",
-      "publishedAt": "2026-12-17T09:03:44.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "summary": "■ 4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상",
-      "link": "https://www.yna.co.kr/view/AKR20261217165300011",
-      "publishedAt": "2026-12-17T09:00:00.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "희소금속·美 제련소에 꽂힌 증권가…고려아연 성장 잠재력 주목",
-      "summary": "최윤범 회장 ‘주기율표 룰렛’ 전략 5년내 생산 품목 30여종으로 확대고려아연이 전통적인 비철금속 제련 기업에서 글로벌 핵심광물 공급 기업으로 변신하면서 증권가의 주목을 받고 있다..",
-      "link": "https://www.mk.co.kr/news/business/12237041",
-      "publishedAt": "2026-12-17T08:58:06.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"28일까지 사야\" 수익률 8% 배당주 [한경 프리미엄9 TODAY]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121771791",
-      "publishedAt": "2026-12-17T08:58:04.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 폴라리스AI파마[041910]는 채무상환자금 등 약 75억원을 조달하고자 제3자배정 유상증자를 결정했다고 17일...",
-      "link": "https://www.yna.co.kr/view/AKR20261217174400008",
-      "publishedAt": "2026-12-17T08:56:28.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "건설업 꺾이면 내수 못 살리는데…정부는 부양 대신 규제 늘렸다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121771961",
-      "publishedAt": "2026-12-17T08:56:18.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "건설업 최악 한파…일자리 16만개 증발",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121772671",
-      "publishedAt": "2026-12-17T08:56:12.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"반도체에 가려졌던 우량주 반격…쉬고 있는 천리마 올라타라\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121772241",
-      "publishedAt": "2026-12-17T08:49:41.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "\"내년 로봇·증권·바이오주 유망\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121772701",
-      "publishedAt": "2026-12-17T08:47:47.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "OCI, 한달새 28% 껑충…태양광·반도체 쌍끌이",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121771611",
-      "publishedAt": "2026-12-17T08:47:32.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
-      "summary": "(서울=연합뉴스) 이도흔 기자 = 정진완 우리은행장은 17일 개인정보 유출 사고와 관련해 기존 2차 인증체계를 우회하고 인공지능(AI) 기술을 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261217172100002",
-      "publishedAt": "2026-12-17T08:47:08.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "[포토] 통합 대한항공 이륙 준비 끝",
-      "summary": "",
-      "link": "https://www.mk.co.kr/news/economy/12237021",
-      "publishedAt": "2026-12-17T08:40:34.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "[포토] 보험범죄 근절한 경찰·보험사 직원들",
-      "summary": "",
-      "link": "https://www.mk.co.kr/news/economy/12237004",
-      "publishedAt": "2026-12-17T08:37:56.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "勞 정년연장 청구서에…與, 청년 의식해 머뭇",
-      "summary": "65세 정년연장 입법을 놓고 정부·여당과 노동계 간 갈등의 골이 깊어지고 있다. 노동계는 대선 공약 이행을 요구하며 사실상 '대선 청구서'를 내밀고 있는 상황인데, 악화일로인 20..",
-      "link": "https://www.mk.co.kr/news/economy/12236993",
-      "publishedAt": "2026-12-17T08:35:56.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "'1조 규모 케이스케일업 펀드'…스틱인베, 첫 투자처는 이온",
-      "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터용 전력·냉각 설비 기업 이온에 700억원을 투자한다. 지난달 말 1조원 규모로 결성한 '케이스케일업 펀드'의 ..",
-      "link": "https://www.mk.co.kr/news/stock/12236985",
-      "publishedAt": "2026-12-17T08:33:28.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
-      "summary": "국내 증시가 미국발 반도체 훈풍에 힘입어 2거래일 연속 상승했다. 반도체 대형주, 보안 관련주가 상승을 주도한 가운데 외국인 투자자들은 10거래일 연속 순매도를 이어가며 주가 상승..",
-      "link": "https://www.mk.co.kr/news/stock/12236984",
-      "publishedAt": "2026-12-17T08:33:27.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "올해 자사주 산 임원들…10명 중 7명 손실 봤다",
-      "summary": "올해 자사주를 사들인 코스피 상장사 임원 10명 중 7명이 평가손실을 기록한 것으로 나타났다. 기업 임원은 누구보다 기업의 경영 상황과 실적 전망에 대해 가장 밝은 이들이다. 때..",
-      "link": "https://www.mk.co.kr/news/stock/12236982",
-      "publishedAt": "2026-12-17T08:33:26.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "해약환급준비금 규제 완화에 보험회사 주가 일제히 치솟아",
-      "summary": "금융당국이 해약환급금준비금(해준금) 제도 개선을 연내에 추진한다는 소식에 17일 보험주가 일제히 급등했다. 배당 여력이 늘어날 것이라는 기대감이 커진 덕분이다. 특히 제도 개선에 ..",
-      "link": "https://www.mk.co.kr/news/stock/12236983",
-      "publishedAt": "2026-12-17T08:33:26.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "\"아빠는 육아휴직 중\"… 男비중 30% 첫 돌파",
-      "summary": "지난해 육아휴직자가 28만명에 육박해 역대 최다를 기록했다. 전년 대비 증가율도 34.2%로 역대 최대를 찍었다. 출생아 증가와 육아휴직 제도 개선에 힘입은 결과로 풀이된다. 특히..",
-      "link": "https://www.mk.co.kr/news/economy/12236978",
-      "publishedAt": "2026-12-17T08:33:24.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "지방이전론에 발칵 … 한은노조 첫 파업 시동",
-      "summary": "정부의 한국은행 본점 지방 이전 움직임에 한은 총재와 노동조합에 이어 간부들까지 집단 반발하고 나섰다. 한은 노동조합은 본점 지방 이전에 반대해 조합원 파업 찬반 총투표를 추진하며..",
-      "link": "https://www.mk.co.kr/news/economy/12236979",
-      "publishedAt": "2026-12-17T08:33:24.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "작년 제조업 이익 29% 껑충… 삼전닉스 빼면 전년比 5%↓",
-      "summary": "지난해 제조업 세전이익이 160조원에 육박하며 역대 최대치를 기록했다. 다만 삼성전자와 SK하이닉스를 제외하면 오히려 전년보다 5% 넘게 줄어 제조업 내 양극화가 두드러졌다. 17..",
-      "link": "https://www.mk.co.kr/news/economy/12236976",
-      "publishedAt": "2026-12-17T08:33:23.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "한중러몽 경제협력 강화…광역두만개발계획 사무국 독립 추진",
-      "summary": "(세종=연합뉴스) 이대희 기자 = 한국·중국·러시아·몽골 등 동북아 지역 다자간 정부협의체인 광역두만개발계획(GTI)이 사무국의 독립 기관화 의...",
-      "link": "https://www.yna.co.kr/view/AKR20261217161900002",
-      "publishedAt": "2026-12-17T08:30:01.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "대형병원 납품업체 줄매각 … 의료유통 M&A 판 커진다",
-      "summary": "주요 대학병원 의약품·의료기기 간접납품사(간납사) 9곳이 이미 매각됐거나 매물로 나와 있는 가운데, 병상 수 기준으로 국내 10위인 아주대병원까지 매도 대열에 합류했다. 개정 의료..",
-      "link": "https://www.mk.co.kr/news/stock/12236934",
-      "publishedAt": "2026-12-17T08:28:23.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "보이스피싱 피해 때 카드사 한 곳에 신고…모든 카드 정지 가능",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 앞으로 보이스피싱 피해를 봤거나 피해가 의심될 때 카드사 한 곳에만 신고해도 다른 카드사의 카드까지 한꺼번에 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261217168700002",
-      "publishedAt": "2026-12-17T08:28:15.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "양구군, 지방세정 종합 평가 2년 연속 장려상 받아",
-      "summary": "(양구=연합뉴스) 양지웅 기자 = 강원 양구군은 17일 도청에서 열린 &apos;2026년 지방세정 운영 종합 평가&apos;에서 우수 시군으로 선정돼 2년 연속...",
-      "link": "https://www.yna.co.kr/view/AKR20261217167400062",
-      "publishedAt": "2026-12-17T08:19:53.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "SK하이닉스, AI 서비스별 맞춤형 HBM 설계 플랫폼 'STCO' 공개",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612176941i",
-      "publishedAt": "2026-12-17T08:17:30.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "한은 \"세종 이전에 최소 9천600억원…본점 신축에만 8년 이상\"",
-      "summary": "(서울=연합뉴스) 한지훈 기자 = 한국은행이 본점을 서울에서 세종시로 옮기려면 1조원 안팎의 비용이 들고 금고 등 화폐 수급 시설을 갖춘 건물을...",
-      "link": "https://www.yna.co.kr/view/AKR20261217163400002",
-      "publishedAt": "2026-12-17T08:16:41.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "프렌치 시크가 반한 서울의 안목…\"한국 읽어야 다음 세대가 보이죠\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121770471",
-      "publishedAt": "2026-12-17T08:07:41.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612176657i",
-      "publishedAt": "2026-12-17T08:00:02.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "콘서트도 아닌데 입장권 완판…개막 전부터 줄 선 '이 행사' [현장+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612176372g",
-      "publishedAt": "2026-12-17T07:45:57.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "[단독] 곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612176870i",
-      "publishedAt": "2026-12-17T07:29:55.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "\"남의 부처 업무도 내 일처럼\"…규제 빗장 부수는 이소영 장관",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612176827i",
-      "publishedAt": "2026-12-17T07:10:22.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[특징주] 실적 개선·주주환원 기대감에 지주사 장 초반 강세",
-      "summary": "(서울=연합뉴스) 조현영 기자 = 계열사 실적 개선과 주주환원 확대에 대한 기대감이 반영되면서 지주사 관련 주식이 강세를 보이고 있다.",
-      "link": "https://www.yna.co.kr/view/AKR20261217072400008",
-      "publishedAt": "2026-12-17T01:35:45.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "AI비서 경쟁에 앱 직접 조작하는 에이전트 가세…'클릭' 도전장",
-      "summary": "(서울=연합뉴스) 한상용 기자 = 국내 인공지능(AI) 에이전트 시장을 둘러싼 빅테크와 토종 기업 간 경쟁이 가열되는 가운데 국내 AI 스타트업...",
-      "link": "https://www.yna.co.kr/view/AKR20261217062400017",
-      "publishedAt": "2026-12-17T01:33:30.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "하나금융 ESG 스타트업 펀드, 후속투자 1000억 유치",
-      "summary": "2022년 이후 ESG 스타트업 63곳 투자 AI 기술로 고령자 고독사 예방하는 스타트업 등하나금융그룹의 ESG 분야 스타트업 투자 프로젝트인 ‘ESG 더블임팩트 매칭펀드’의 투자..",
-      "link": "https://www.mk.co.kr/news/it/12236472",
-      "publishedAt": "2026-12-17T01:31:49.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "내부자도 물렸다…자사주 산 코스피 임원들 10명 중 7명 손실",
-      "summary": "코스피 임원 1192명 투자성적표 2195억 사들여 387억 평가손실올해 자사주를 사들인 코스피 상장사 임원 10명 중 7명이 평가손실을 기록한 것으로 나타났다. 기업의 경영 상황..",
-      "link": "https://www.mk.co.kr/news/stock/12236470",
-      "publishedAt": "2026-12-17T01:27:48.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"",
-      "summary": "(서울=연합뉴스) 박경준 정연솔 기자 = 더불어민주당 권칠승 정책위의장은 17일 한국은행이 정부의 한은 본부 지방 이전 가능성을 두고 반발하는 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261217062000001",
-      "publishedAt": "2026-12-17T01:25:47.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "한은 부서장들도 지방 이전 반발…\"논의 즉각 중단해야\"",
-      "summary": "(서울=연합뉴스) 한지훈 기자 = 정부의 한국은행 본점 지방 이전 움직임에 신현송 총재와 노동조합에 이어 부서장들도 반발하고 나섰다.",
-      "link": "https://www.yna.co.kr/view/AKR20261217068900002",
-      "publishedAt": "2026-12-17T01:25:27.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "BNK금융, ESG ‘AAA’…세계 은행 상위 14%",
-      "summary": "은행 655곳 중 상위 14% 진입 개인정보 보호가 등급상향 견인 산업금융·포용금융도 좋은 평가BNK금융그룹이 글로벌 투자자들이 가장 많이 참고하는 환경·사회·지배구조(ESG) 평..",
-      "link": "https://www.mk.co.kr/news/society/12236468",
-      "publishedAt": "2026-12-17T01:25:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
-      "summary": "(",
-      "link": "https://www.yna.co.kr/view/AKR20261217067500002",
-      "publishedAt": "2026-12-17T01:21:29.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "해외인프라공사, 피치 국제신용등급 AA-…국가신용등급 수준",
-      "summary": "(서울=연합뉴스) 임기창 기자 = 한국해외인프라도시개발지원공사(KIND)는 세계 3대 국제신용평가사 중 하나인 피치로부터 국제신용등급 AA-를 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261217062700003",
-      "publishedAt": "2026-12-17T01:18:13.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "[MK시그널] DXC 테크놀러지 매도신호 포착, 수익률 24.5% 달성",
-      "summary": "안녕하세요. 미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다. 16일, DXC 테크놀러지(DXC)가 MK시그널에서 매도 신호가 포착돼 수익률 24.50% 달성..",
-      "link": "https://www.mk.co.kr/news/stock/12236462",
-      "publishedAt": "2026-12-17T01:12:46.000Z"
     }
   ]
 }
