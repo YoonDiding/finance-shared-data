@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-23T16:57:22.434Z",
+  "updatedAt": "2026-12-24T01:01:18.184Z",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "코스피",
       "short": "KOSPI",
       "currency": "KRW",
-      "current": 5290.34,
-      "previous": 5150.48,
-      "dayChange": 139.86,
-      "dayChangePct": 2.72,
-      "monthChangePct": 12.36,
-      "lastUpdated": "2026-12-23T11:05:40.000Z",
+      "current": 5269.17,
+      "previous": 5173.41,
+      "dayChange": 95.76,
+      "dayChangePct": 1.85,
+      "monthChangePct": 5.26,
+      "lastUpdated": "2026-12-24T00:41:10.000Z",
       "candles": [
-        {
-          "date": "2026-11-23",
-          "close": 4708.54
-        },
         {
           "date": "2026-11-24",
           "close": 5006.03
@@ -96,6 +92,14 @@
         {
           "date": "2026-12-21",
           "close": 5290.34
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5173.41
+        },
+        {
+          "date": "2026-12-24",
+          "close": 5269.17
         }
       ]
     },
@@ -104,17 +108,13 @@
       "name": "나스닥",
       "short": "NASDAQ",
       "currency": "USD",
-      "current": 24819.06,
-      "previous": 25017.28,
-      "dayChange": -198.22,
-      "dayChangePct": -0.79,
-      "monthChangePct": 3.03,
-      "lastUpdated": "2026-12-23T16:57:17.000Z",
+      "current": 25028.96,
+      "previous": 24745.98,
+      "dayChange": 282.98,
+      "dayChangePct": 1.14,
+      "monthChangePct": 5.46,
+      "lastUpdated": "2026-12-23T22:15:59.000Z",
       "candles": [
-        {
-          "date": "2026-11-23",
-          "close": 24089.56
-        },
         {
           "date": "2026-11-24",
           "close": 23733.54
@@ -192,8 +192,12 @@
           "close": 25017.28
         },
         {
+          "date": "2026-12-22",
+          "close": 24745.98
+        },
+        {
           "date": "2026-12-23",
-          "close": 24819.06
+          "close": 25028.96
         }
       ]
     },
@@ -202,17 +206,13 @@
       "name": "S&P 500",
       "short": "S&P500",
       "currency": "USD",
-      "current": 7329.78,
-      "previous": 7349.16,
-      "dayChange": -19.38,
-      "dayChangePct": -0.26,
-      "monthChangePct": 1.28,
-      "lastUpdated": "2026-12-23T16:57:21.000Z",
+      "current": 7378.44,
+      "previous": 7318.07,
+      "dayChange": 60.37,
+      "dayChangePct": 0.82,
+      "monthChangePct": 2.46,
+      "lastUpdated": "2026-12-23T21:31:24.000Z",
       "candles": [
-        {
-          "date": "2026-11-23",
-          "close": 7237.17
-        },
         {
           "date": "2026-11-24",
           "close": 7201.09
@@ -290,8 +290,12 @@
           "close": 7349.16
         },
         {
+          "date": "2026-12-22",
+          "close": 7318.07
+        },
+        {
           "date": "2026-12-23",
-          "close": 7329.78
+          "close": 7378.44
         }
       ]
     }
