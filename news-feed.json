@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-26T09:16:08.687Z",
+  "updatedAt": "2026-12-26T15:58:16.375Z",
   "historyDays": 7,
-  "count": 436,
+  "count": 441,
   "items": [
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612263318i",
+      "publishedAt": "2026-12-26T14:29:04.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
+      "summary": "코스닥 신용거래융자 잔고 26조 372억원 최근 15거래일 연속 다시 증가세 “비반도체 업종으로 순환매가 유입”외국인들의 매도가 지속되는 가운데 반도체 이외 업종으로 순환매가 확산..",
+      "link": "https://www.mk.co.kr/news/stock/12243402",
+      "publishedAt": "2026-12-26T13:48:28.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612251904i",
+      "publishedAt": "2026-12-26T13:00:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241656i",
+      "publishedAt": "2026-12-26T11:00:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612236634g",
+      "publishedAt": "2026-12-26T09:49:35.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241208i",
+      "publishedAt": "2026-12-26T09:00:03.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612262914i",
+      "publishedAt": "2026-12-26T09:00:03.000Z"
+    },
     {
       "source": "연합뉴스",
       "category": "경제",
@@ -3474,22 +3530,6 @@
       "summary": "주식 거래 권리를 보유하는 주식워런트증권(ELW)지난 [최병일의 금융 리터러시 2.0] 시리즈에는 인공지능(AI)을 활용해 옵션의 기본 원리와 기초자산의 가격 변화에 따른 손익 구..",
       "link": "https://www.mk.co.kr/news/economy/12237893",
       "publishedAt": "2026-12-19T21:00:00.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "2주 남은 병오년…‘KDB생명 매각’, ‘중앙피앤아이·홀딩스 회생’ 성과 낼까 [M&A복덕방]",
-      "summary": "올해를 2주 남긴 다음주 인수·합병(M&A) 시장에서는 중앙그룹 회생 계열사 두 곳의 회생계획안 제출이 예정돼 있다. 중앙피앤아이와 중앙홀딩스는 오는 22일까지 서울회생법원에 회생..",
-      "link": "https://www.mk.co.kr/news/stock/12238426",
-      "publishedAt": "2026-12-19T10:52:20.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-      "summary": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 ..",
-      "link": "https://www.mk.co.kr/news/economy/12238413",
-      "publishedAt": "2026-12-19T09:20:36.000Z"
     }
   ]
 }
