@@ -1,8 +1,168 @@
 {
-  "updatedAt": "2026-12-26T15:58:16.375Z",
+  "updatedAt": "2026-12-27T00:15:14.904Z",
   "historyDays": 7,
-  "count": 441,
+  "count": 452,
   "items": [
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "고유가에 치이고, 모기업에 밀린 '대한항공' 이젠 뜰까?",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612252249i",
+      "publishedAt": "2026-12-27T00:06:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122402796",
+      "publishedAt": "2026-12-27T00:00:02.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+      "summary": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹이 올해 11월까지 약 25조원 규모의 생산적 금융을 공급했다.",
+      "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+      "publishedAt": "2026-12-27T00:00:02.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "춘천시, 민생경제 정책 평가 '우수'…특교세 3억5천만원 확보",
+      "summary": "(춘천=연합뉴스) 양지웅 기자 = 강원 춘천시는 시민 생활 안정과 골목상권 활성화를 위해 추진한 민생경제 정책이 정부 평가에서 성과를 인정받아 ...",
+      "link": "https://www.yna.co.kr/view/AKR20261227013300062",
+      "publishedAt": "2026-12-26T23:52:12.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+      "summary": "(서울=연합뉴스) 김세린 기자 = 편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능(AI) 플랫폼에서 상품 추천과 할인 행사 안내, 점포...",
+      "link": "https://www.yna.co.kr/view/AKR20261227012000030",
+      "publishedAt": "2026-12-26T23:35:52.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "지갑 닫은 韓, 카드 긁은 美…양극단 달린 올 연말 소비株",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612240736i",
+      "publishedAt": "2026-12-26T23:30:01.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "인천 주택 매매가 다시 하락…전월세는 상승세",
+      "summary": "(인천=연합뉴스) 최은지 기자 = 지난달(11월) 인천의 주택 매매가격이 하락한 반면 전월세 가격은 상승세를 이어갔다.",
+      "link": "https://www.yna.co.kr/view/AKR20261227010600065",
+      "publishedAt": "2026-12-26T23:30:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
+      "summary": "개인 순매수 상위 10개, 고점比 58%↓ 8개 종목, 두 배 이상 올라야 원금 회복 삼전 107%·하닉 154% 올라야 본전 매수 기반 약화·변동성 장기화에 발목올해 국내 증시에..",
+      "link": "https://www.mk.co.kr/news/stock/12243437",
+      "publishedAt": "2026-12-26T23:07:38.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"일본 대신 한국 간다\"…韓·中 하늘길 30% 늘어 세계 1위",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612251894i",
+      "publishedAt": "2026-12-26T23:00:03.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "'주고 싶지만 쥐고도 싶은' 재산, 해법은 신탁",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241044i",
+      "publishedAt": "2026-12-26T22:54:01.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612273498i",
+      "publishedAt": "2026-12-26T22:42:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+      "summary": "배당 포함 총수익률 올해 10%삼전닉스(삼성전자·SK하이닉스)가 2026년 주가 최고점 대비 반토막이 났다. 투자자들은 주가 변동성(급등·급락)의 환희 이후 좌절을 1년 만에 모두..",
+      "link": "https://www.mk.co.kr/news/economy/12242938",
+      "publishedAt": "2026-12-26T22:30:00.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
+      "summary": "(뉴욕=연합뉴스) 임수정 특파원 = 미국 항공사들이 매년 수백달러의 연회비를 내는 제휴 신용카드 고객을 붙잡기 위해 공항 라운지의 규모와 서비스...",
+      "link": "https://www.yna.co.kr/view/AKR20261227006800072",
+      "publishedAt": "2026-12-26T22:28:45.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
+      "summary": "(인천=연합뉴스) 홍현기 기자 = 올해 인천경제자유구역의 외국인직접투자(FDI) 실적이 급감해 연간 목표치를 달성하지 못했다.",
+      "link": "https://www.yna.co.kr/view/AKR20261224045100065",
+      "publishedAt": "2026-12-26T22:17:00.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122734697",
+      "publishedAt": "2026-12-26T22:15:40.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "“돈 되는 기업만 생존”…2027년 전망과 투자전략〔JP모간 분석〕",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612251936i",
+      "publishedAt": "2026-12-26T22:00:05.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "직원 3명 무단결근에 문 닫은 사장님…\"5000만원 물어내\" [사장님 고충백서]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612238402i",
+      "publishedAt": "2026-12-26T22:00:03.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122411176",
+      "publishedAt": "2026-12-26T22:00:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "데이트통장 같이 썼는데 공제 혜택은 한 쪽만?…금액 크면 공동 명의가 해법",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241456i",
+      "publishedAt": "2026-12-26T22:00:01.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "“동전 던져서 정하자”…13년 ‘샅바싸움’ 조선의 수도 이전 전쟁 돌아보니",
+      "summary": "한양~개성 오가며 줄다리기 결국 동전 던져 수도 결정도 옮긴 뒤에도 곳곳에서 혼란 비용·정주여건 해법 등 주목정부가 지난 23일 한국은행과 예금보험공사 등 수도권 공공기관 174곳..",
+      "link": "https://www.mk.co.kr/news/economy/12243425",
+      "publishedAt": "2026-12-26T21:19:54.000Z"
+    },
     {
       "source": "한국경제",
       "category": "증권",
@@ -3458,78 +3618,6 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/2026122008957",
       "publishedAt": "2026-12-20T02:36:07.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
-      "summary": "(서울=연합뉴스) 한승호 선임기자 = 이번 주로 예정된 제2차 공공기관 지방 이전 계획 발표를 앞두고 중앙은행인 한국은행(한은)이 조직적인 반발...",
-      "link": "https://www.yna.co.kr/view/AKR20261219058600546",
-      "publishedAt": "2026-12-19T23:08:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "올해도 헛바퀴 거제경찰서 이전…현 청사는 누수·사무공간 부족",
-      "summary": "(거제=연합뉴스) 정종호 기자 = 경남 거제지역의 오랜 현안인 거제경찰서 이전 문제가 올해도 뚜렷한 해법을 찾지 못한 채 해를 넘기게 됐다.",
-      "link": "https://www.yna.co.kr/view/AKR20261218129200052",
-      "publishedAt": "2026-12-19T23:03:00.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "롯데하이마트, 공정위 '공정 거래 자율 준수' A등급 획득",
-      "summary": "(서울=연합뉴스) 박예나 기자 = 롯데하이마트는 공정거래위원회가 주관하는 올해 &apos;공정 거래 자율 준수 프로그램&apos;(CP) 등급 평가에서 A등급을 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261218151700030",
-      "publishedAt": "2026-12-19T23:00:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "국내 신용평가사, LG전자 신용등급 전망 잇따라 상향",
-      "summary": "(서울=연합뉴스) 송정은 기자 = 최근 국내 3대 신용평가사가 LG전자 신용등급 전망을 잇따라 상향하고 있다.",
-      "link": "https://www.yna.co.kr/view/AKR20261218136000003",
-      "publishedAt": "2026-12-19T22:30:02.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
-      "summary": "(서울=연합뉴스) 조성흠 기자 = 인공지능(AI) 기능을 탑재한 제품이 국내 가전 시장의 주류가 된 가운데 고객 선호도가 가장 높은 브랜드는 L...",
-      "link": "https://www.yna.co.kr/view/AKR20261218145500003",
-      "publishedAt": "2026-12-19T22:15:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
-      "summary": "(서울=연합뉴스) 배영경 기자 = 내년도 실손의료보험 보험료가 전 세대 평균 8∼9% 오를 것으로 전망된다.",
-      "link": "https://www.yna.co.kr/view/AKR20261219036100002",
-      "publishedAt": "2026-12-19T22:13:01.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
-      "summary": "국내 법관 80% “허위판례 인용경험 있어” 美선 AI 실수 배상책임보험 가입 기업 등장 기존보험서 대상 제외하려는 보험사도 있어변호사가 인공지능(AI)이 작성한 서면을 법원에 제..",
-      "link": "https://www.mk.co.kr/news/economy/12238470",
-      "publishedAt": "2026-12-19T22:07:09.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "“양이 농민을 몰아냈다” … 사유재산권과 임금 노동자를 낳은 ‘인클로저 운동’",
-      "summary": "인클로저 운동으로 토지 이용 효율성 급등 자급자족 농촌경제에서 이윤추구 경제로 전환 계기 영세 소작농 도시 유입돼 임금 노동자 계층 형성시장경제가 원활하게 작동하기 위한 가장 핵..",
-      "link": "https://www.mk.co.kr/news/economy/12237875",
-      "publishedAt": "2026-12-19T21:33:00.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
-      "summary": "주식 거래 권리를 보유하는 주식워런트증권(ELW)지난 [최병일의 금융 리터러시 2.0] 시리즈에는 인공지능(AI)을 활용해 옵션의 기본 원리와 기초자산의 가격 변화에 따른 손익 구..",
-      "link": "https://www.mk.co.kr/news/economy/12237893",
-      "publishedAt": "2026-12-19T21:00:00.000Z"
     }
   ]
 }
