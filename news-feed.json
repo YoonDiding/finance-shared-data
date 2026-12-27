@@ -1,8 +1,112 @@
 {
-  "updatedAt": "2026-12-27T09:40:40.913Z",
+  "updatedAt": "2026-12-27T16:44:42.060Z",
   "historyDays": 7,
-  "count": 443,
+  "count": 450,
   "items": [
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612284433i",
+      "publishedAt": "2026-12-27T15:40:44.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "MBK, 2년 전 890억 받았는데…골프존 매각 앞두고 또 중간배당",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612274412g",
+      "publishedAt": "2026-12-27T13:55:34.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "이언주 “한은 이전, 바람직해도 강제할 수 없어…시기·방식은 자율 결정해야”",
+      "summary": "같은 날 李대통령, 한은 노조위원장 발언 공유하며 세종 이전 필요성 역설이재명 대통령이 27일 한국은행의 세종 이전 필요성을 거듭 강조한 가운데 여당 내에서 이전의 자율성과 절차..",
+      "link": "https://www.mk.co.kr/news/economy/12243810",
+      "publishedAt": "2026-12-27T13:41:47.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+      "summary": "부동산 자산 상위 1%에 진입하기 위한 문턱이 34억원까지 높아지며 1년 새 기준선이 4억원이나 뛰었다. 반면 전체 가구의 가운데에 해당하는 중위 가구의 부동산 자산은 오히려 10..",
+      "link": "https://www.mk.co.kr/news/economy/12243809",
+      "publishedAt": "2026-12-27T13:17:55.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+      "summary": "(세종=연합뉴스) 안채원 기자 = 이형일 부총리 겸 재정경제부 장관은 27일 경제현안간담회를 열고 양극화 대응 추진 방향과 관련 주요 과제를 논...",
+      "link": "https://www.yna.co.kr/view/AKR20261227061700002",
+      "publishedAt": "2026-12-27T12:36:50.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "연비 5등급이라 기대 안 했는데…1억대 벤츠 직접 몰아보니 [신차털기]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612239146g",
+      "publishedAt": "2026-12-27T12:00:16.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122742861",
+      "publishedAt": "2026-12-27T11:35:54.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
+      "summary": "노조위원장 “정부 측과 긴박한 대면 조율 위해 서울 남아야” 李 “재경부는 오래 전 세종에, 금융위도 이번에 이전”이재명 대통령이 한국은행의 세종 이전에 반대하는 노동조합을 향해 ..",
+      "link": "https://www.mk.co.kr/news/economy/12243798",
+      "publishedAt": "2026-12-27T11:31:48.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "summary": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 27일 &quot;집값이 연착륙해 안정되길 바라지만, 경착륙을 하는 경우라도 실질가치 이하로 떨어질 때...",
+      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "publishedAt": "2026-12-27T10:03:13.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122742877",
+      "publishedAt": "2026-12-27T09:55:45.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "6개월 새 '12조' 늘었다…LH 덮친 '370조 빚 폭탄' 공포",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612241027H",
+      "publishedAt": "2026-12-27T09:27:08.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612274217i",
+      "publishedAt": "2026-12-27T08:53:30.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122741781",
+      "publishedAt": "2026-12-27T08:44:36.000Z"
+    },
     {
       "source": "매일경제",
       "category": "증권",
@@ -18,6 +122,14 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/2026122741631",
       "publishedAt": "2026-12-27T08:43:05.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122741141",
+      "publishedAt": "2026-12-27T08:40:23.000Z"
     },
     {
       "source": "한국경제",
@@ -3490,62 +3602,6 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/202612189002i",
       "publishedAt": "2026-12-20T21:00:03.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122014467",
-      "publishedAt": "2026-12-20T12:23:14.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122010427",
-      "publishedAt": "2026-12-20T12:00:03.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612201437i",
-      "publishedAt": "2026-12-20T11:55:22.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
-      "summary": "(세종=연합뉴스) 이대희 기자 = 이형일 부총리 겸 재정경제부 장관은 20일 경제현안간담회를 열고 초광역특구 추진 동향을 논의했다고 재경부가 밝...",
-      "link": "https://www.yna.co.kr/view/AKR20261220053000002",
-      "publishedAt": "2026-12-20T11:15:54.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "'7% 빠졌다고? 지금 사야지'…개미들 1136억 쓸어담은 종목 [한경우의 돈 되는 데이터]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121892736",
-      "publishedAt": "2026-12-20T11:00:03.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
-      "summary": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 20일 한국은행 임직원들이 지방 이전설에 반발하는 것을 두고 &quot;독립성 때문이라는 주장도 있지만...",
-      "link": "https://www.yna.co.kr/view/AKR20261220020051001",
-      "publishedAt": "2026-12-20T10:25:48.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
-      "summary": "(서울=연합뉴스) 배영경 기자 = 예금보험공사가 부산계열 저축은행 파산 이후 14년간 회수가 지연됐던 캄보디아 캄코시티 사업 관련 자산 매각을 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261220048300002",
-      "publishedAt": "2026-12-20T09:53:33.000Z"
     }
   ]
 }
