@@ -1,8 +1,248 @@
 {
-  "updatedAt": "2026-12-28T00:27:04.399Z",
+  "updatedAt": "2026-12-28T10:39:58.380Z",
   "historyDays": 7,
-  "count": 450,
+  "count": 451,
   "items": [
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "iM금융지주 황병우 회장 연임",
+      "summary": "황병우 iM금융지주 회장(사진)이 연임에 성공했다. 28일 iM금융지주 회장후보추천위원회는 회의를 열고 차기 회장 후보로 황 회장을 추천했다고 밝혔다. 회추위는 앞서 지난 9월 ..",
+      "link": "https://www.mk.co.kr/news/economy/12244489",
+      "publishedAt": "2026-12-28T10:08:23.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286683i",
+      "publishedAt": "2026-12-28T10:04:52.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "케이뱅크, 구로에 AI 전용 데이터센터 신설",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286725i",
+      "publishedAt": "2026-12-28T09:56:55.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286713i",
+      "publishedAt": "2026-12-28T09:55:40.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 지아이이노베이션[358570]은 초기 전임상 단계의 차세대 알레르기 신약 후보물질에 대한 글로벌(일본 제외) ...",
+      "link": "https://www.yna.co.kr/view/AKR20261228155500017",
+      "publishedAt": "2026-12-28T09:54:51.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[단독] “공무원도 9천피는 못참죠”…마통 빚투 4년만에 늘었다는데",
+      "summary": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다. 상반기 증시 활황에 ..",
+      "link": "https://www.mk.co.kr/news/economy/12244488",
+      "publishedAt": "2026-12-28T09:54:27.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+      "summary": "(서울=연합뉴스) 박건희 기자 = 내년 국내 중소·중견기업의 연구개발(R&amp;amp;D) 투자와 연구인력은 모두 늘었지만 대기업 투자와 채용 규모는...",
+      "link": "https://www.yna.co.kr/view/AKR20261228151900017",
+      "publishedAt": "2026-12-28T09:52:28.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "식약처, '카드뮴 초과' 중국산 고사리 일부 제품 회수",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 식품의약품안전처는 중국산 고사리 일부 제품에서 카드뮴이 기준보다 많이 검출돼 해당 제품을 판매 중단하고 회수한...",
+      "link": "https://www.yna.co.kr/view/AKR20261228153100017",
+      "publishedAt": "2026-12-28T09:50:23.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "경주시, 캄보디아 정부 대신 민간업체와 거래하다 '사달'(종합)",
+      "summary": "(경주=연합뉴스) 손대성 기자 = 경북 경주시 공무원이 계절근로자 출입국 문제를 해결하려고 캄보디아에 갔다가 인신매매 미수 혐의로 기소된 배경에...",
+      "link": "https://www.yna.co.kr/view/AKR20261228147151053",
+      "publishedAt": "2026-12-28T09:48:57.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권",
+      "summary": "신한銀, 성과급 520% 축포 쏘자 역대급 실적 다른 은행원도 기대 작년 350%보다 최대 170%P ↑ 대신 임금인상률은 3%로 제한해신한은행 노사가 역대 최대 수준인 ‘520..",
+      "link": "https://www.mk.co.kr/news/economy/12244487",
+      "publishedAt": "2026-12-28T09:48:20.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
+      "summary": "암스테르담대·라이스대 연구결과주식시장이 고전할 때면 어김없이 등장하는 단어들이 있습니다. 하나는 ‘증권시장안정펀드’, 그리고 다른 하나는 ‘공매도 금지’입니다. 엄밀한 정량 분석을..",
+      "link": "https://www.mk.co.kr/news/stock/12244486",
+      "publishedAt": "2026-12-28T09:46:48.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "반도체 초호황·해킹·커닝·롤러코스피…AI에 울고 웃었다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122866041",
+      "publishedAt": "2026-12-28T09:40:10.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286342i",
+      "publishedAt": "2026-12-28T09:34:02.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "배당 가로막던 보험규제 풀려...현대해상·한화손보 주주환원 나설까",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286789i",
+      "publishedAt": "2026-12-28T09:33:19.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "두산, 이웃사랑 성금 20억 기부",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122865341",
+      "publishedAt": "2026-12-28T09:30:14.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "김재철 동원 명예회장 일대기 학습만화로",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122865371",
+      "publishedAt": "2026-12-28T09:29:33.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "경제",
+      "title": "\"정부는 떳떳하지 못했다\"…조종사 노조, 무안참사 2주기 앞두고 성명",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612286771i",
+      "publishedAt": "2026-12-28T09:29:19.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "캄보디아 계절근로자 데리러 간 경주시 공무원 현지서 재판 회부(종합)",
+      "summary": "(경주=연합뉴스) 손대성 기자 = 외국인 계절근로자 출입국 차질 문제를 해결하기 위해 캄보디아로 건너간 경북 경주시 공무원이 현지에서 기소돼 이...",
+      "link": "https://www.yna.co.kr/view/AKR20261228100951053",
+      "publishedAt": "2026-12-28T09:19:21.000Z"
+    },
+    {
+      "source": "연합뉴스",
+      "category": "경제",
+      "title": "DN솔루션즈, BNK경남은행과 맞손…협력기업 금융지원",
+      "summary": "(서울=연합뉴스) 장하나 기자 = DN솔루션즈는 BNK경남은행과 손잡고 중소기업의 금융비용 부담 완화와 성장 기반 강화에 나선다고 28일 밝혔다...",
+      "link": "https://www.yna.co.kr/view/AKR20261228153500003",
+      "publishedAt": "2026-12-28T09:18:43.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "DN솔루션즈, BNK경남은행과 협력기업 금융지원",
+      "summary": "200억원 규모 협력사 금융지원 대출금리 최대 3.5%P 감면DN솔루션즈가 BNK경남은행와 손잡고 중소기업의 금융비용 부담 완화와 성장 기반 강화에 나선다 28일 DN솔루션즈는 B..",
+      "link": "https://www.mk.co.kr/news/society/12244476",
+      "publishedAt": "2026-12-28T09:16:45.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122865111",
+      "publishedAt": "2026-12-28T09:08:41.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "[속보] iM금융지주 차기 회장 후보에 황병우 현 회장",
+      "summary": "iM금융지주는 회장후보추천위원회(회추위)가 황병우 현 회장을 차기 회장 후보로 추천했다고 28일 밝혔다. 연합뉴스에 따르면 회추위는 지난달 27일 황 회장과 은행장 출신 외부 후보..",
+      "link": "https://www.mk.co.kr/news/economy/12244472",
+      "publishedAt": "2026-12-28T09:08:24.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "'파죽지세' 안랩, 시총 100위 진입",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122865061",
+      "publishedAt": "2026-12-28T09:04:30.000Z"
+    },
+    {
+      "source": "한국경제",
+      "category": "증권",
+      "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026122865091",
+      "publishedAt": "2026-12-28T09:03:50.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "경제",
+      "title": "AI비서 민원 폭주에 … 정부 '전화 끊을 권리' 추진",
+      "summary": "정부가 관공서 민원실 상담사들에게 '인공지능(AI) 비서의 전화를 종료할 수 있는 권리'를 부여하는 방안을 추진한다. 상담사가 자율적 판단에 따라 AI 비서와의 통화를 종료하더라도..",
+      "link": "https://www.mk.co.kr/news/economy/12244446",
+      "publishedAt": "2026-12-28T08:46:08.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
+      "summary": "국제통화기금(IMF)이 대만의 올해 명목 국내총생산(GDP)을 세계 22위(1조200억달러)로 전망했다. 세계 12위인 한국(2조2460억달러)의 45% 수준이다. 반면 대만 증시..",
+      "link": "https://www.mk.co.kr/news/stock/12244443",
+      "publishedAt": "2026-12-28T08:46:07.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "[2027 신년기획] \"기업가치 높이면 ESG평가 가점\"",
+      "summary": "3년 뒤 내가 투자한 기업의 매출과 이익이 얼마나 될까. 대만증권거래소(TWSE)는 상장사들이 투자자들의 이런 질문에 숫자로 답하도록 최근 공시 규제를 오히려 완화했다. 그동안 T..",
+      "link": "https://www.mk.co.kr/news/stock/12244436",
+      "publishedAt": "2026-12-28T08:45:19.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아",
+      "summary": "\"귀사의 배당성향은 어느 정도입니까.\" 대만의 자산운용사 퉁이투신의 둥융콴 총경리는 기업 경영진을 만나면 가장 먼저 이렇게 묻는다고 전했다. 회사가 당기순이익 중 얼마를 주주에게 ..",
+      "link": "https://www.mk.co.kr/news/stock/12244434",
+      "publishedAt": "2026-12-28T08:45:18.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "[2027 신년기획] '숨은 진주' 키우는 박옥지수 … 소외된 우량주 담고, 주가 뛰면 제외",
+      "summary": "대만의 '국민 상장지수펀드(ETF)'인 유안타 대만50(0050)이 추종하는 대만50지수는 시가총액 상위 50개 기업을 담는다. 반면 대만증권거래소(TWSE) 자회사인 대만지수회사..",
+      "link": "https://www.mk.co.kr/news/stock/12244431",
+      "publishedAt": "2026-12-28T08:43:07.000Z"
+    },
+    {
+      "source": "매일경제",
+      "category": "증권",
+      "title": "[2027 신년기획] TSMC 빼도 AI생태계 탄탄 …'춘구' 개미가 하락장 방어",
+      "summary": "\"TSMC는 대만의 호국신산(護國神山)입니다. 그런데 그 산 아래에도 호국신산은 여럿 있습니다.\" 지난 17일 타이베이에서 만난 둥융콴 퉁이투신 총경리는 '대만 증시가 TSMC에 ..",
+      "link": "https://www.mk.co.kr/news/stock/12244432",
+      "publishedAt": "2026-12-28T08:43:07.000Z"
+    },
     {
       "source": "연합뉴스",
       "category": "경제",
@@ -3370,238 +3610,6 @@
       "summary": "",
       "link": "https://www.hankyung.com/article/202612213624i",
       "publishedAt": "2026-12-21T11:00:03.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "‘민주적 정당’이라는 믿음의 동굴을 나오며 [논설실 Pick]",
-      "summary": "민주·약자 보호 낡은 믿음에 갇혀 있을 때, 청년들은 숙의의 지혜로 동굴의 어둠을 깼다. 여당은 이 청년들 앞에 표를 구할 염치 있는가.50대에 접어든 필자에게 민주당은 오랫동..",
-      "link": "https://www.mk.co.kr/news/economy/12239618",
-      "publishedAt": "2026-12-21T09:51:37.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-      "summary": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
-      "link": "https://www.yna.co.kr/view/AKR20261221156000017",
-      "publishedAt": "2026-12-21T09:30:21.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "회계학회, 'KAA-한경 언론상'에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612213764i",
-      "publishedAt": "2026-12-21T09:29:59.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "상장기업 영구채 발행 40% 급증…'숨겨진 빚' 주의보",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612213238i",
-      "publishedAt": "2026-12-21T09:25:43.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "장기투자 배당소득 분리과세 확대 나서나",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136571",
-      "publishedAt": "2026-12-21T09:21:28.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "이찬진 금감원장 \"주식 장기투자 稅혜택 검토\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122137021",
-      "publishedAt": "2026-12-21T09:21:07.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "'장기투자 세제' 띄운 금융당국...배당소득 분리과세 확대할까",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612213376i",
-      "publishedAt": "2026-12-21T09:14:21.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "증권",
-      "title": "장기투자 활성화...정부, 세제 지원책 마련한다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612213161i",
-      "publishedAt": "2026-12-21T09:11:43.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "고객 대신 AI 동맹, 달라진 '구광모 메시지'",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136801",
-      "publishedAt": "2026-12-21T09:01:28.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "이규호 코오롱 회장, '오너 4세 경영' 개막",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136811",
-      "publishedAt": "2026-12-21T09:00:41.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "구광모 \"AI는 반드시 잡아야 할 기회\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136871",
-      "publishedAt": "2026-12-21T09:00:14.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-      "summary": "(창원=연합뉴스) 김선경 기자 = 창원상공회의소는 21일 오후 그랜드머큐어 앰버서더 창원에서 정영식 제6대 회장 취임식을 열었다.",
-      "link": "https://www.yna.co.kr/view/AKR20261221066300052",
-      "publishedAt": "2026-12-21T09:00:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "summary": "■ &apos;검은 넥타이&apos; 법관대표회의…曺탄핵소추에 &quot;깊은 유감&quot;",
-      "link": "https://www.yna.co.kr/view/AKR20261221147700011",
-      "publishedAt": "2026-12-21T09:00:00.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "현대차, 국내 최초 수소전기 광역버스 출시",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136841",
-      "publishedAt": "2026-12-21T08:59:31.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136861",
-      "publishedAt": "2026-12-21T08:59:05.000Z"
-    },
-    {
-      "source": "한국경제",
-      "category": "경제",
-      "title": "LS전선, 美 희토류 영구자석 공장 내년 착공",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026122136831",
-      "publishedAt": "2026-12-21T08:58:36.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "이찬진 “삼전닉스 단일종목 레버리지 ETF 도입 여전히 후회”",
-      "summary": "거래량 추락한 단종레 상폐 가능성 언급 “삼전닉스 변동성, 6~7월보다 더 심해” 가계대출 규제엔 “내년도 총량관리 필요”이찬진 금융감독원장이 삼성전자와 SK하이닉스 단일종목 레버..",
-      "link": "https://www.mk.co.kr/news/stock/12239598",
-      "publishedAt": "2026-12-21T08:57:08.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "기업은행, 내년 기업대출 목표 조정…비수도권 늘리고 수도권은 2000억 줄여",
-      "summary": "정책금융기관 4곳 중 유일하게 수도권 목표액 낮춰 금융위, 지방 지원 늘리려 산은·기은 경영평가 손질IBK기업은행이 내년 기업대출 공급 목표를 올해보다 1조원 늘리면서도 수도권 몫..",
-      "link": "https://www.mk.co.kr/news/economy/12239593",
-      "publishedAt": "2026-12-21T08:47:40.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "25년동안 쉬지않고 샀다…韓, 美주식 1천조원 보유",
-      "summary": "한국 투자자들이 올해까지 25년 연속으로 미국 주식을 순매수하는 대기록을 세우게 됐다. 2002년 시작한 순매수 행렬은 글로벌 금융위기나 코로나19 팬데믹이 발생했을 때도 멈추지 ..",
-      "link": "https://www.mk.co.kr/news/stock/12239591",
-      "publishedAt": "2026-12-21T08:43:59.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "나라경제 13% 커져도 가계지갑 '홀쭉'",
-      "summary": "반도체 특수로 역대급 호황을 맞은 한국 경제가 내년 4% 안팎의 성장률과 1인당 국민소득 5만달러 시대를 바라보고 있다. 하지만 거시경제 성과가 일부에 집중되면서 민생 전체에 성장..",
-      "link": "https://www.mk.co.kr/news/economy/12239587",
-      "publishedAt": "2026-12-21T08:43:57.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "이찬진 \"소형 단종레, 상장 의미없는 수준\"",
-      "summary": "금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다. 지난 7월 신규 상장을 잠정 중단하고 투자 요건을 강화한 데 이어 거래..",
-      "link": "https://www.mk.co.kr/news/stock/12239584",
-      "publishedAt": "2026-12-21T08:43:51.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도",
-      "summary": "국내외에서 해킹 사고가 잇따르고 인공지능(AI) 발전에 따른 기존 암호체계의 안전성 우려가 커지면서 일본 증시에서도 사이버보안 관련주가 급등하고 있다. 일학개미들도 이달 들어 주..",
-      "link": "https://www.mk.co.kr/news/stock/12239582",
-      "publishedAt": "2026-12-21T08:43:50.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "물 탈 돈 없어 하락일 매수 60% 줄고 … 또 떨어질라 상승일 매도 4.6배 늘어",
-      "summary": "하반기 들어 급락한 코스피를 떠받치던 개인투자자들이 점차 소극적으로 바뀌어가고 있다. 상반기 주가가 떨어질 때마다 적극적으로 저가매수에 나섰던 개인들이 하반기에는 하락일 매수 규모..",
-      "link": "https://www.mk.co.kr/news/stock/12239583",
-      "publishedAt": "2026-12-21T08:43:50.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "증권",
-      "title": "보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아",
-      "summary": "금융권을 중심으로 해킹 사고가 잇따르면서 국내 증시에서 사이버보안 관련주들의 강세가 이어지고 있다. 보안 대장주 안랩은 주가가 가파르게 상승하며 장중 한때 코스닥 시가총액 9위에 ..",
-      "link": "https://www.mk.co.kr/news/stock/12239581",
-      "publishedAt": "2026-12-21T08:43:49.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "30대도 희망퇴직 칼바람 … 부실징후 기업만 308곳",
-      "summary": "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다. 인공지능(AI)·반도..",
-      "link": "https://www.mk.co.kr/news/economy/12239572",
-      "publishedAt": "2026-12-21T08:42:45.000Z"
-    },
-    {
-      "source": "매일경제",
-      "category": "경제",
-      "title": "50대 월급 132만원 올랐는데 … 세금·이자 등 지출 127만원 늘어",
-      "summary": "# 중소기업에 다니는 박 모씨(55)는 매달 460만원가량의 월급을 받지만 정작 자신과 아내를 위해 쓸 수 있는 돈은 얼마 되지 않는다. 치매를 앓고 있는 어머니는 요양원에 모셨고..",
-      "link": "https://www.mk.co.kr/news/economy/12239570",
-      "publishedAt": "2026-12-21T08:42:44.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
-      "summary": "(대구=연합뉴스) 김현태 기자 = 대구참여연대는 21일 성명을 내고 한국은행의 지방 이전 반대 입장에 대해 &quot;자신들의 연구 결과마저 부정하는 전...",
-      "link": "https://www.yna.co.kr/view/AKR20261221140600053",
-      "publishedAt": "2026-12-21T08:42:27.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
-      "summary": "(세종=연합뉴스) 이대희 기자 = 정부가 개발도상국에 빌려주는 유상 원조와 대가 없이 주는 무상 원조를 연계할 신규 후보 사업 24개를 선정했다...",
-      "link": "https://www.yna.co.kr/view/AKR20261221148300002",
-      "publishedAt": "2026-12-21T08:30:01.000Z"
-    },
-    {
-      "source": "연합뉴스",
-      "category": "경제",
-      "title": "경기 하이브리드차 채권매입 의무화 반년…800억 기금 재원 확보",
-      "summary": "(수원=연합뉴스) 최찬흥 기자 = 재정난을 겪는 경기도가 배기량 1천600cc 초과 하이브리드차량 등록 때 지역개발채권 매입을 의무화한 뒤 반년...",
-      "link": "https://www.yna.co.kr/view/AKR20261221141700061",
-      "publishedAt": "2026-12-21T08:14:48.000Z"
     }
   ]
 }
